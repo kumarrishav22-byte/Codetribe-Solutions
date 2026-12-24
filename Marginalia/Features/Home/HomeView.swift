@@ -75,7 +75,7 @@ struct HomeView: View {
                     }
                     .leaf(padding: Space.m + 2)
                 }
-                .buttonStyle(PressableStyle())
+                .buttonStyle(PressableStyle()).accessibilityIdentifier("insights")
                 .accessibilityHint("Opens reading insights")
                 .padding(.horizontal, Space.margin)
             }

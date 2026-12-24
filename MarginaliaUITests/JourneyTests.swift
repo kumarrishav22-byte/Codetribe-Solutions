@@ -97,4 +97,44 @@ final class JourneyTests: XCTestCase {
         XCTAssertTrue(app.navigationBars["Settings"].waitForExistence(timeout: 5))
         picture("11 Settings")
     }
+
+    func testSearchFindsBooksOffline() {
+        skipOnboarding()
+        tab("Search")
+        let field = app.searchFields.firstMatch
+        XCTAssertTrue(field.waitForExistence(timeout: 10))
+        field.tap()
+        field.typeText("meditations")
+        XCTAssertTrue(app.staticTexts["In the collection"].waitForExistence(timeout: 10))
+        XCTAssertTrue(app.staticTexts["Meditations"].firstMatch.exists)
+        picture("12 Search")
+    }
+
+    func testFinishingABookOpensInsights() {
+        skipOnboarding()
+        tab("Library")
+        find("book-The Reader’s Handbook").tap()
+        find("status").tap()
+        app.buttons["Finished"].firstMatch.tap()
+        tab("Home")
+        let insights = app.descendants(matching: .any)["insights"].firstMatch
+        for _ in 0 ..< 8 where !(insights.exists && insights.isHittable) { app.swipeUp() }
+        insights.tap()
+        XCTAssertTrue(app.navigationBars["Insights"].waitForExistence(timeout: 5))
+        picture("13 Insights")
+    }
+
+    func testDarkMode() {
+        XCUIDevice.shared.appearance = .dark
+        defer { XCUIDevice.shared.appearance = .light }
+        skipOnboarding()
+        picture("14 Home, dark")
+        tab("Discover")
+        Thread.sleep(forTimeInterval: 1)
+        picture("15 Discover, dark")
+        tab("Library")
+        find("book-The Reader’s Handbook").tap()
+        find("read")
+        picture("16 Book, dark")
+    }
 }
