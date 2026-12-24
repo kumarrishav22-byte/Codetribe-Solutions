@@ -31,6 +31,13 @@ final class DownloadService: NSObject {
         configuration.timeoutIntervalForResource = 24 * 3600
         return URLSession(configuration: configuration, delegate: self, delegateQueue: .main)
     }()
+    /// Used when iOS cannot offer background transfers. Downloads then need the app to stay open.
+    @ObservationIgnored private lazy var foreground: URLSession = {
+        let configuration = URLSessionConfiguration.default
+        configuration.waitsForConnectivity = false
+        return URLSession(configuration: configuration, delegate: self, delegateQueue: .main)
+    }()
+    @ObservationIgnored private var backgroundIsBroken = false
 
     init(library: LibraryService, importer: BookImporter, catalog: CatalogService, preferences: Preferences) {
         self.library = library; self.importer = importer; self.catalog = catalog; self.preferences = preferences
@@ -57,7 +64,7 @@ final class DownloadService: NSObject {
         states[item.id] = .waiting
         if let data = try? Data(contentsOf: resumeFile(item.id)) {
             try? FileManager.default.removeItem(at: resumeFile(item.id))
-            let task = session.downloadTask(withResumeData: data)
+            let task = (backgroundIsBroken ? foreground : session).downloadTask(withResumeData: data)
             // An older system may drop the description, so set it again from the saved attempt.
             task.taskDescription = task.taskDescription ?? Ticket(catalogID: item.id, attempt: 0).text
             task.resume()
@@ -69,8 +76,10 @@ final class DownloadService: NSObject {
     func cancel(_ catalogID: String) {
         states[catalogID] = nil
         try? FileManager.default.removeItem(at: resumeFile(catalogID))
-        session.getAllTasks { tasks in
-            tasks.filter { $0.taskDescription.flatMap(Ticket.init(text:))?.catalogID == catalogID }.forEach { $0.cancel() }
+        for session in backgroundIsBroken ? [session, foreground] : [session] {
+            session.getAllTasks { tasks in
+                tasks.filter { $0.taskDescription.flatMap(Ticket.init(text:))?.catalogID == catalogID }.forEach { $0.cancel() }
+            }
         }
     }
 
@@ -99,7 +108,7 @@ final class DownloadService: NSObject {
         }
         var request = URLRequest(url: options[ticket.attempt].0)
         request.allowsCellularAccess = preferences.downloadsOnCellular
-        let task = session.downloadTask(with: request)
+        let task = (backgroundIsBroken ? foreground : session).downloadTask(with: request)
         task.taskDescription = ticket.text
         task.resume()
     }
@@ -165,14 +174,22 @@ extension DownloadService: URLSessionDownloadDelegate {
         }
     }
 
-    nonisolated func urlSession(_: URLSession, task: URLSessionTask, didCompleteWithError error: Error?) {
+    nonisolated func urlSession(_ session: URLSession, task: URLSessionTask, didCompleteWithError error: Error?) {
         guard let error = error as? URLError else { return }
+        let inBackground = session.configuration.identifier != nil
         let text = task.taskDescription
         let resume = error.downloadTaskResumeData
         // Cancelled with data to resume means iOS ended it, for example when the app was swiped away.
         if error.code == .cancelled, resume == nil { return }
         MainActor.assumeIsolated {
             guard let ticket = text.flatMap(Ticket.init(text:)) else { return }
+            let serviceFailures: [URLError.Code] = [.backgroundSessionWasDisconnected, .backgroundSessionInUseByAnotherProcess, .backgroundSessionRequiresSharedContainer, .unknown]
+            if inBackground, resume == nil, serviceFailures.contains(error.code) {
+                // The transfer service failed, not the network, so fetch the book from inside the app.
+                backgroundIsBroken = true
+                if states[ticket.catalogID] != nil { begin(ticket) }
+                return
+            }
             if let resume { try? resume.write(to: resumeFile(ticket.catalogID), options: .atomic) }
             let offline = [.notConnectedToInternet, .networkConnectionLost, .timedOut, .cancelled].contains(error.code)
             states[ticket.catalogID] = .paused(offline ? "The connection dropped. Your progress is saved." : "The download stopped. Try again.")

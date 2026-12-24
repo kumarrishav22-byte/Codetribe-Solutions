@@ -131,11 +131,9 @@ final class JourneyTests: XCTestCase {
         picture("13 Insights")
     }
 
-    func testDarkModeFollowsThePhone() {
-        app.terminate()
-        XCUIDevice.shared.appearance = .dark
-        defer { XCUIDevice.shared.appearance = .light }
-        app.launch()
+    /// The automatic build switches the whole simulator to dark before running this one.
+    func testDarkModeFollowsThePhone() throws {
+        try XCTSkipUnless(ProcessInfo.processInfo.environment["PHONE_IS_DARK"] == "1", "Needs a phone already set to dark")
         skipOnboarding()
         picture("14 Home, dark")
         XCTAssertLessThan(brightness(), 0.3, "The phone is dark but the app is light")
@@ -169,7 +167,12 @@ final class JourneyTests: XCTestCase {
         shelf.tap()
         find("row-pg-45109").tap()
         find("download").tap()
-        find("read", 90).tap()
+        let read = app.descendants(matching: .any)["read"].firstMatch
+        if !read.waitForExistence(timeout: 90) {
+            picture("18 Download failed")
+            XCTFail("The book did not arrive. The page says: \(app.staticTexts.allElementsBoundByIndex.map(\.label).joined(separator: " | "))")
+        }
+        read.tap()
         waitForPage("A downloaded book")
         picture("18 A downloaded book")
     }

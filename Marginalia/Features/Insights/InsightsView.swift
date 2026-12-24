@@ -59,7 +59,7 @@ struct InsightsView: View {
             HStack(alignment: .top) {
                 Figure(value: "\(books.filter { $0.status == .finished }.count)", label: "Books finished")
                 Figure(value: "\(books.filter { $0.status == .reading }.count)", label: "In progress")
-                Figure(value: Pace.describe(minutes: stats.totalMinutes), label: "Time reading")
+                Figure(value: stats.totalMinutes < 1 ? "0 min" : Pace.describe(minutes: stats.totalMinutes), label: "Time reading")
             }
             HStack(alignment: .top) {
                 Figure(value: stats.totalPages.formatted(), label: "Pages read")

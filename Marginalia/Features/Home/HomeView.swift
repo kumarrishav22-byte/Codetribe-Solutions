@@ -70,7 +70,7 @@ struct HomeView: View {
                 NavigationLink(value: Route.insights) {
                     HStack(alignment: .firstTextBaseline, spacing: Space.l) {
                         Figure(value: "\(finished)", label: finished == 1 ? "book finished" : "books finished")
-                        Figure(value: Pace.describe(minutes: stats.totalMinutes), label: "spent reading")
+                        Figure(value: stats.totalMinutes < 1 ? "0 min" : Pace.describe(minutes: stats.totalMinutes), label: "spent reading")
                         Figure(value: "\(marks.filter { $0.kind != .bookmark }.count)", label: "passages kept")
                     }
                     .leaf(padding: Space.m + 2)

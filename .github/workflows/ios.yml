@@ -55,7 +55,7 @@ jobs:
         run: |
           set -o pipefail
           xcodebuild build-for-testing -project Marginalia.xcodeproj -scheme Marginalia -destination "$DESTINATION" \
-            -clonedSourcePackagesDirPath .packages -derivedDataPath build CODE_SIGNING_ALLOWED=NO 2>&1 | tee build.log | grep -E "error:|warning: .*Marginalia|BUILD" || true
+            -clonedSourcePackagesDirPath .packages -derivedDataPath build CODE_SIGN_IDENTITY=- 2>&1 | tee build.log | grep -E "error:|warning: .*Marginalia|BUILD" || true
           scripts/annotate.sh error "Build errors" "error:" build.log
           scripts/annotate.sh warning "Warnings in the app" "/Codetribe-Solutions/(Marginalia|CoreTests|MarginaliaTests|MarginaliaUITests)/.*warning:" build.log
           grep -q "TEST BUILD SUCCEEDED" build.log
@@ -63,18 +63,34 @@ jobs:
         run: |
           set -o pipefail
           xcodebuild test-without-building -project Marginalia.xcodeproj -scheme Marginalia -destination "$DESTINATION" \
-            -derivedDataPath build -resultBundlePath Results.xcresult CODE_SIGNING_ALLOWED=NO 2>&1 | tee test.log | grep -E "Test Case|error:|TEST" || true
+            -derivedDataPath build -resultBundlePath Results.xcresult CODE_SIGN_IDENTITY=- 2>&1 | tee test.log | grep -E "Test Case|error:|TEST" || true
           scripts/annotate.sh error "Test failures" "error:|Fatal error|crashed" test.log
-          scripts/annotate.sh notice "Tests" "^Test [Cc]ase .*(passed|failed)|Executed [0-9]+ test" test.log
+          scripts/annotate.sh notice "Tests" "^Test [Cc]ase .*(passed|failed)|Executed [0-9]+ test|TIMING" test.log
           grep -q "TEST EXECUTE SUCCEEDED" test.log
+      - name: Test with the phone set to dark
+        if: success() || failure()
+        env:
+          TEST_RUNNER_PHONE_IS_DARK: "1"
+        run: |
+          xcrun simctl ui "${DESTINATION##*id=}" appearance dark
+          xcodebuild test-without-building -project Marginalia.xcodeproj -scheme Marginalia -destination "$DESTINATION" \
+            -only-testing:MarginaliaUITests/JourneyTests/testDarkModeFollowsThePhone \
+            -derivedDataPath build -resultBundlePath Dark.xcresult CODE_SIGN_IDENTITY=- > dark.log 2>&1 || true
+          xcrun simctl ui "${DESTINATION##*id=}" appearance light
+          scripts/annotate.sh error "Dark mode failures" "error:|Fatal error|crashed" dark.log
+          grep -q "TEST EXECUTE SUCCEEDED" dark.log
       - name: Collect screenshots
         if: always()
-        run: xcrun xcresulttool export attachments --path Results.xcresult --output-path screenshots || true
+        run: |
+          xcrun xcresulttool export attachments --path Results.xcresult --output-path screenshots || true
+          xcrun xcresulttool export attachments --path Dark.xcresult --output-path screenshots-dark || true
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: screenshots-and-logs
           path: |
             screenshots
+            screenshots-dark
+            dark.log
             build.log
             test.log
