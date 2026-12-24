@@ -10,7 +10,7 @@ struct MarginaliaApp: App {
         // Large titles in the same serif as every other heading.
         let base = UIFontDescriptor.preferredFontDescriptor(withTextStyle: .largeTitle)
         let bold = base.withDesign(.serif)?.withSymbolicTraits(.traitBold) ?? base
-        UINavigationBar.appearance().largeTitleTextAttributes = [.font: UIFont(descriptor: bold, size: 0)]
+        UINavigationBar.appearance().largeTitleTextAttributes = [.font: UIFont(descriptor: bold, size: 0), .foregroundColor: UIColor(Palette.ink)]
     }
 
     var body: some Scene {

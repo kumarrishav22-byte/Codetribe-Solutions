@@ -14,7 +14,7 @@ struct SettingsView: View {
             }
             .listRowBackground(Palette.raised)
             Section("Appearance") {
-                Picker("Theme", selection: $preferences.appearance.animation(Motion.settle)) { ForEach(AppearanceMode.allCases) { Text($0.title).tag($0) } }
+                Picker("Theme", selection: $preferences.appearance.animation(Motion.settle)) { ForEach(AppearanceMode.allCases) { Text($0.title).tag($0) } }.accessibilityIdentifier("theme")
                 Picker("Covers", selection: $preferences.coverStyle) { ForEach(CoverStyle.allCases) { Text($0.title).tag($0) } }
                 NavigationLink("Text and page") { ReadingPage() }
             }

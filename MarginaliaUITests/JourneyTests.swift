@@ -1,7 +1,7 @@
 import XCTest
 
 /// Walks the main journeys as a reader would, and keeps a screenshot of each stop.
-/// None of them need the internet.
+/// Only `testDownloadARealBook` needs the internet, and it runs only when asked for.
 @MainActor
 final class JourneyTests: XCTestCase {
     private var app: XCUIApplication!
@@ -49,10 +49,15 @@ final class JourneyTests: XCTestCase {
         for _ in 0 ..< 4 where !start.isHittable { app.swipeUp() }
         find("start-handbook").tap()
         find("page", 30)
-        // The page draws itself in a web view, which is slow to start on a cold simulator.
-        XCTAssertTrue(app.webViews.staticTexts.firstMatch.waitForExistence(timeout: 60), "The page stayed blank")
-        Thread.sleep(forTimeInterval: 1)
+        waitForPage("First opening") // Includes starting the web view, which is slow on a cold simulator.
         picture("04 Reader")
+        app.buttons["Close book"].tap()
+        Thread.sleep(forTimeInterval: 1)
+        tab("Library")
+        find("book-The Reader’s Handbook").tap()
+        find("read").tap()
+        find("page", 30)
+        waitForPage("Second opening")
         app.swipeLeft(); app.swipeLeft()
         Thread.sleep(forTimeInterval: 2)
         picture("05 Reader, a chapter")
@@ -122,20 +127,72 @@ final class JourneyTests: XCTestCase {
         for _ in 0 ..< 8 where !(insights.exists && insights.isHittable) { app.swipeUp() }
         insights.tap()
         XCTAssertTrue(app.navigationBars["Insights"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["Books finished"].firstMatch.waitForExistence(timeout: 5) || app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS 'Books finished'")).firstMatch.exists)
         picture("13 Insights")
     }
 
-    func testDarkMode() {
+    func testDarkModeFollowsThePhone() {
+        app.terminate()
         XCUIDevice.shared.appearance = .dark
         defer { XCUIDevice.shared.appearance = .light }
+        app.launch()
         skipOnboarding()
         picture("14 Home, dark")
-        tab("Discover")
-        Thread.sleep(forTimeInterval: 1)
-        picture("15 Discover, dark")
+        XCTAssertLessThan(brightness(), 0.3, "The phone is dark but the app is light")
         tab("Library")
         find("book-The Reader’s Handbook").tap()
         find("read")
         picture("16 Book, dark")
+    }
+
+    func testDarkThemeInSettings() {
+        skipOnboarding()
+        XCTAssertGreaterThan(brightness(), 0.7)
+        find("settings").tap()
+        find("theme").tap()
+        app.buttons["Dark"].firstMatch.tap()
+        Thread.sleep(forTimeInterval: 1)
+        picture("17 Settings, dark")
+        XCTAssertLessThan(brightness(), 0.3, "Choosing Dark did not darken the app")
+        tab("Discover")
+        Thread.sleep(forTimeInterval: 1)
+        picture("15 Discover, dark")
+    }
+
+    /// Fetches one short book from Project Gutenberg and opens it.
+    func testDownloadARealBook() throws {
+        try XCTSkipUnless(ProcessInfo.processInfo.environment["LIVE_DOWNLOAD"] == "1", "Runs only when started by hand")
+        skipOnboarding()
+        tab("Discover")
+        let shelf = app.descendants(matching: .any)["subject-philosophy"].firstMatch
+        for _ in 0 ..< 6 where !(shelf.exists && shelf.isHittable) { app.swipeUp() }
+        shelf.tap()
+        find("row-pg-45109").tap()
+        find("download").tap()
+        find("read", 90).tap()
+        waitForPage("A downloaded book")
+        picture("18 A downloaded book")
+    }
+
+    // MARK: Helpers
+
+    /// Waits for text on the page and records how long that took.
+    private func waitForPage(_ name: String) {
+        let start = Date()
+        XCTAssertTrue(app.webViews.staticTexts.firstMatch.waitForExistence(timeout: 60), "The page stayed blank")
+        XCTContext.runActivity(named: String(format: "TIMING %@: page after %.1f seconds", name, Date().timeIntervalSince(start))) { _ in }
+        Thread.sleep(forTimeInterval: 1)
+    }
+
+    /// How light the page background is, from 0 to 1, read near the left edge of the screen.
+    private func brightness() -> CGFloat {
+        guard let image = XCUIScreen.main.screenshot().image.cgImage,
+              let strip = image.cropping(to: CGRect(x: 4, y: image.height / 3, width: 8, height: image.height / 3)),
+              let context = CGContext(data: nil, width: 1, height: 1, bitsPerComponent: 8, bytesPerRow: 4, space: CGColorSpaceCreateDeviceRGB(), bitmapInfo: CGImageAlphaInfo.noneSkipLast.rawValue)
+        else { XCTFail("Could not read the screen"); return 0.5 }
+        context.interpolationQuality = .medium
+        context.draw(strip, in: CGRect(x: 0, y: 0, width: 1, height: 1))
+        guard let pixel = context.data?.assumingMemoryBound(to: UInt8.self) else { return 0.5 }
+        return (CGFloat(pixel[0]) + CGFloat(pixel[1]) + CGFloat(pixel[2])) / 765
     }
 }

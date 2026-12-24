@@ -19,19 +19,22 @@ struct InsightsView: View {
     var body: some View {
         let stats = ReadingStats(sessions.map(\.sample))
         ScrollView {
-            if stats.totalMinutes < 1 {
+            if stats.totalMinutes < 1, !books.contains(where: { $0.status == .finished }) {
                 EmptyNote(title: "Your story starts with a page", message: "Read for a minute or two and this page will begin to fill in.", symbol: "chart.bar")
             } else {
                 VStack(alignment: .leading, spacing: Space.xl) {
                     Text(remark(stats)).font(.literary(.title2)).lineSpacing(4).marginRule(width: 3)
                     totals(stats)
-                    activity(stats)
-                    consistency(stats)
-                    subjects(stats)
-                    NavigationLink(value: Route.history) {
-                        HStack { Text("Reading history"); Spacer(); Image(systemName: "chevron.right").foregroundStyle(Palette.inkSoft) }.font(.body.weight(.medium)).foregroundStyle(Palette.ink).leaf()
+                    // Charts wait for reading time; a book marked as finished has none of its own.
+                    if stats.totalMinutes >= 1 {
+                        activity(stats)
+                        consistency(stats)
+                        subjects(stats)
+                        NavigationLink(value: Route.history) {
+                            HStack { Text("Reading history"); Spacer(); Image(systemName: "chevron.right").foregroundStyle(Palette.inkSoft) }.font(.body.weight(.medium)).foregroundStyle(Palette.ink).leaf()
+                        }
+                        .buttonStyle(PressableStyle())
                     }
-                    .buttonStyle(PressableStyle())
                 }
                 .padding(Space.margin)
             }
@@ -42,6 +45,7 @@ struct InsightsView: View {
     }
 
     private func remark(_ stats: ReadingStats) -> String {
+        if stats.totalMinutes < 1 { return "Your finished books are counted here. Time and pages begin the next time you read." }
         let days = stats.daysRead(inLast: 30, endingOn: .now)
         if days == 0 { return "It has been a while. Your books have kept your place." }
         let base = "You’ve read on \(days) of the last 30 days."
@@ -60,7 +64,7 @@ struct InsightsView: View {
             HStack(alignment: .top) {
                 Figure(value: stats.totalPages.formatted(), label: "Pages read")
                 Figure(value: "\(marks.filter { $0.kind != .bookmark }.count)", label: "Passages kept")
-                Figure(value: "\(Int((stats.pagesPerMinute * 60).rounded()))", label: "Pages an hour")
+                Figure(value: stats.totalMinutes < 1 ? "–" : "\(Int((stats.pagesPerMinute * 60).rounded()))", label: "Pages an hour")
             }
         }
         .leaf(padding: Space.l)

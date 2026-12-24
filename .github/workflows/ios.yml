@@ -26,6 +26,8 @@ jobs:
     timeout-minutes: 60
     env:
       DESTINATION: ""
+      # A run started by hand also downloads one real book.
+      TEST_RUNNER_LIVE_DOWNLOAD: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/cache@v4
