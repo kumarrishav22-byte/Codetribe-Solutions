@@ -1,13 +1,68 @@
 name: iOS
+
 on:
   push:
-    paths-ignore: ["docs/**", "**.md"]
+  pull_request:
   workflow_dispatch:
+
+concurrency:
+  group: ios-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
 jobs:
-  probe:
-    runs-on: macos-latest
+  core:
+    runs-on: macos-15
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - run: |
-          sw_vers; ls /Applications | grep -i xcode; xcodebuild -version
-          xcrun simctl list devices available | tail -40
+      - run: swift test
+
+  app:
+    runs-on: macos-15
+    timeout-minutes: 60
+    env:
+      DESTINATION: ""
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: .packages
+          key: packages-${{ hashFiles('Marginalia.xcodeproj/project.pbxproj') }}
+      - name: Choose the newest iPhone simulator
+        run: |
+          xcodebuild -version
+          id=$(xcrun simctl list devices available -j | python3 -c "
+          import json, sys
+          phones = [(tuple(map(int, os.split('iOS-')[1].split('-'))), d['name'], d['udid'])
+                    for os, ds in json.load(sys.stdin)['devices'].items() if 'iOS-' in os
+                    for d in ds if d['name'].startswith('iPhone') and 'SE' not in d['name']]
+          print(max(phones)[2])")
+          echo "DESTINATION=platform=iOS Simulator,id=$id" >> "$GITHUB_ENV"
+      - name: Build
+        run: |
+          set -o pipefail
+          xcodebuild build-for-testing -project Marginalia.xcodeproj -scheme Marginalia -destination "$DESTINATION" \
+            -clonedSourcePackagesDirPath .packages -derivedDataPath build CODE_SIGNING_ALLOWED=NO 2>&1 | tee build.log | grep -E "error:|warning: .*Marginalia|BUILD" || true
+          grep -E "^/.*error:|^error:|xcodebuild: error" build.log | sort -u | head -40 | sed "s|$GITHUB_WORKSPACE/||" | while IFS= read -r line; do echo "::error::$line"; done
+          grep -q "TEST BUILD SUCCEEDED" build.log
+      - name: Test
+        run: |
+          set -o pipefail
+          xcodebuild test-without-building -project Marginalia.xcodeproj -scheme Marginalia -destination "$DESTINATION" \
+            -derivedDataPath build -resultBundlePath Results.xcresult CODE_SIGNING_ALLOWED=NO 2>&1 | tee test.log | grep -E "Test Case|error:|TEST" || true
+          grep -E "error:" test.log | sort -u | head -40 | sed "s|$GITHUB_WORKSPACE/||" | while IFS= read -r line; do echo "::error::$line"; done
+          grep -q "TEST EXECUTE SUCCEEDED" test.log
+      - name: Collect screenshots
+        if: always()
+        run: xcrun xcresulttool export attachments --path Results.xcresult --output-path screenshots || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screenshots-and-logs
+          path: |
+            screenshots
+            build.log
+            test.log

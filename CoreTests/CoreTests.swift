@@ -69,6 +69,11 @@ final class CatalogIndexTests: XCTestCase {
                        "https://standardebooks.org/ebooks/marcus-aurelius/meditations/george-long/downloads/marcus-aurelius_meditations_george-long.epub?source=download")
     }
 
+    func testCoTranslatorsAreHyphenatedInTheFileName() {
+        XCTAssertEqual(Edition.standardEbooks("leo-tolstoy/war-and-peace/louise-maude_aylmer-maude").downloadURLs[0].absoluteString,
+                       "https://standardebooks.org/ebooks/leo-tolstoy/war-and-peace/louise-maude_aylmer-maude/downloads/leo-tolstoy_war-and-peace_louise-maude-aylmer-maude.epub?source=download")
+    }
+
     func testCopyrightCautionUsesDeathPlusSeventy() {
         var b = book("a", .philosophy)
         XCTAssertFalse(b.mayBeInCopyrightOutsideUS(currentYear: 2026))
@@ -194,5 +199,55 @@ final class NotesTests: XCTestCase {
         XCTAssertNil(BookFormat.detect(header: Data("<!doctype html>".utf8)))
         XCTAssertEqual(FileNaming.safe("On War: Vol/1"), "On War Vol 1")
         XCTAssertEqual(FileNaming.safe("///"), "Marginalia")
+    }
+}
+
+/// The catalogue that ships with the app.
+final class BundledCatalogTests: XCTestCase {
+    private func load() throws -> CatalogDocument {
+        #if canImport(MarginaliaCore)
+        let url = URL(fileURLWithPath: #filePath).deletingLastPathComponent().deletingLastPathComponent().appendingPathComponent("Marginalia/Resources/catalog.json")
+        #else
+        let url = try XCTUnwrap(Bundle.main.url(forResource: "catalog", withExtension: "json"))
+        #endif
+        return try JSONDecoder().decode(CatalogDocument.self, from: Data(contentsOf: url))
+    }
+
+    func testEveryBookIsComplete() throws {
+        let document = try load()
+        let topics = Set(Subject.allCases.flatMap(\.topics))
+        XCTAssertGreaterThan(document.books.count, 100)
+        XCTAssertEqual(Set(document.books.map(\.id)).count, document.books.count)
+        for book in document.books {
+            XCTAssertFalse(book.editions.isEmpty, book.title)
+            XCTAssertFalse(book.summary.isEmpty, book.title)
+            XCTAssertTrue(book.isCurated, book.title)
+            XCTAssertFalse(book.topics.isEmpty, book.title)
+            XCTAssertTrue(topics.isSuperset(of: book.topics), "\(book.title): \(book.topics)")
+            XCTAssertTrue(book.editions.allSatisfy { $0.downloadURLs.allSatisfy { $0.scheme == "https" } }, book.title)
+            if let birth = book.authorBirth, let death = book.authorDeath { XCTAssertLessThan(birth, death, book.title) }
+        }
+    }
+
+    func testEveryShelfAndTopicHasBooks() throws {
+        let document = try load()
+        for subject in Subject.allCases {
+            let shelf = document.books.filter { $0.subject == subject }
+            XCTAssertGreaterThanOrEqual(shelf.count, 5, subject.title)
+            for topic in subject.topics { XCTAssertTrue(shelf.contains { $0.topics.contains(topic) }, "\(subject.title) offers \(topic) but has no such book") }
+        }
+    }
+
+    func testPathsCollectionsAndPassagesPointAtRealBooks() throws {
+        let document = try load()
+        let ids = Set(document.books.map(\.id))
+        XCTAssertGreaterThanOrEqual(document.paths.count, 7)
+        for path in document.paths {
+            XCTAssertGreaterThanOrEqual(path.steps.count, 5, path.title)
+            XCTAssertEqual(Set(path.steps.map(\.bookID)).count, path.steps.count, path.title)
+            XCTAssertTrue(ids.isSuperset(of: path.steps.map(\.bookID)), path.title)
+        }
+        for feature in document.features { XCTAssertTrue(ids.isSuperset(of: feature.bookIDs), feature.title) }
+        for insight in document.insights { XCTAssertTrue(ids.contains(insight.bookID), insight.text) }
     }
 }

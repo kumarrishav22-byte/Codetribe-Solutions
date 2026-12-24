@@ -54,6 +54,11 @@
 			path = MarginaliaUITests;
 			sourceTree = "<group>";
 		};
+		4D4152470000000000000013 /* CoreTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = CoreTests;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -89,6 +94,7 @@
 			children = (
 				4D4152470000000000000010 /* Marginalia */,
 				4D4152470000000000000011 /* MarginaliaTests */,
+				4D4152470000000000000013 /* CoreTests */,
 				4D4152470000000000000012 /* MarginaliaUITests */,
 				4D4152470000000000000007 /* Config */,
 				4D4152470000000000000003 /* Products */,
@@ -158,6 +164,7 @@
 			);
 			fileSystemSynchronizedGroups = (
 				4D4152470000000000000011 /* MarginaliaTests */,
+				4D4152470000000000000013 /* CoreTests */,
 			);
 			name = MarginaliaTests;
 			packageProductDependencies = (
