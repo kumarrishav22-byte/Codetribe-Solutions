@@ -102,7 +102,7 @@ final class Preferences {
         self.store = store
         load()
         guard CloudSupport.isEnabled else { return }
-        NotificationCenter.default.addObserver(forName: NSUbiquitousKeyValueStore.didChangeExternallyNotification, object: nil, queue: .main) { [weak self] _ in
+        _ = NotificationCenter.default.addObserver(forName: NSUbiquitousKeyValueStore.didChangeExternallyNotification, object: nil, queue: .main) { [weak self] _ in
             MainActor.assumeIsolated { self?.pullFromCloud() }
         }
         pullFromCloud()

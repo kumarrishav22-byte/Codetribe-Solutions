@@ -54,7 +54,8 @@ struct Edition: Codable, Hashable, Identifiable, Sendable {
     /// - Parameter path: for example `marcus-aurelius/meditations/george-long`.
     static func standardEbooks(_ path: String) -> Edition {
         let page = "https://standardebooks.org/ebooks/\(path)"
-        let file = path.replacingOccurrences(of: "/", with: "_")
+        // Co-translators are joined with "_" in the page address but with "-" in the file name.
+        let file = path.replacingOccurrences(of: "_", with: "-").replacingOccurrences(of: "/", with: "_")
         return Edition(
             source: .standardEbooks,
             pageURL: URL(string: page)!,

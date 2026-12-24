@@ -6,3 +6,6 @@ xcuserdata/
 *.xcuserstate
 Config/Local.xcconfig
 *.xcresult
+.build-packages/
+.catalog-cache/
+pg_catalog.csv.gz

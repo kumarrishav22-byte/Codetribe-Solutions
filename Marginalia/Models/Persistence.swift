@@ -2,7 +2,8 @@ import Foundation
 import SwiftData
 
 enum FileStore {
-    /// Application Support is private to the app and included in device backups.
+    /// Application Support is private to the app and included in device backups. Downloaded books are
+    /// marked to be left out, because they can be fetched again.
     static let root: URL = make(URL.applicationSupportDirectory.appending(path: "Marginalia", directoryHint: .isDirectory))
     static let books: URL = make(root.appending(path: "Books", directoryHint: .isDirectory))
     static let database: URL = make(root.appending(path: "Database", directoryHint: .isDirectory))

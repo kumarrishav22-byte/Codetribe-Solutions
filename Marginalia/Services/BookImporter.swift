@@ -75,6 +75,12 @@ final class BookImporter {
         do {
             if FileManager.default.fileExists(atPath: destination.path) { _ = try FileManager.default.replaceItemAt(destination, withItemAt: staged) } else { try FileManager.default.moveItem(at: staged, to: destination) }
         } catch { throw ImportError.noSpace }
+        // Books that can be downloaded again don't belong in the device's backup; your own files do.
+        if book.source != .imported, book.source != .marginalia {
+            var file = destination, values = URLResourceValues()
+            values.isExcludedFromBackup = true
+            try? file.setResourceValues(values)
+        }
         book.fileName = name
         book.format = format
         book.wordCount = inspection.wordCount
@@ -105,23 +111,30 @@ final class BookImporter {
 
     /// Places the bundled handbook in a new library so there is something to open offline.
     func installHandbook() async {
-        guard library.book(catalogID: Handbook.id) == nil,
+        // Once only: a reader who deletes it does not want it back.
+        // One that arrived from another device through iCloud still needs its file.
+        let existing = library.book(catalogID: Handbook.id)
+        guard existing.map({ !$0.isDownloaded }) ?? !UserDefaults.standard.bool(forKey: Handbook.installedKey),
               let source = Bundle.main.url(forResource: Handbook.resource, withExtension: "epub") else { return }
         let staged = FileManager.default.temporaryDirectory.appending(path: UUID().uuidString)
         guard (try? FileManager.default.copyItem(at: source, to: staged)) != nil else { return }
-        let book = Book(title: Handbook.title, author: "Marginalia")
+        let book = existing ?? Book(title: Handbook.title, author: "Marginalia")
         book.catalogID = Handbook.id
         book.source = .marginalia
         book.rights = BookSourceID.marginalia.rights
         book.subject = .growth
         book.summary = Handbook.summary
-        library.context.insert(book)
-        do { try await adopt(staged, for: book) } catch { library.delete(book) }
+        if existing == nil { library.context.insert(book) }
+        do {
+            try await adopt(staged, for: book)
+            UserDefaults.standard.set(true, forKey: Handbook.installedKey)
+        } catch { if existing == nil { library.delete(book) } }
     }
 }
 
 enum Handbook {
     static let id = "marginalia-handbook"
+    static let installedKey = "handbookInstalled"
     static let resource = "handbook"
     static let title = "The Reader’s Handbook"
     static let summary = "A short guide to reading with a pencil in hand: choosing a book, marking it, remembering it and putting it to use. It also shows you around the app."

@@ -1,0 +1,2805 @@
+{
+ "books": [
+  {
+   "id": "pg-15877",
+   "title": "Meditations",
+   "author": "Marcus Aurelius",
+   "authorBirth": 121,
+   "authorDeath": 180,
+   "translator": "George Long",
+   "year": 180,
+   "subject": "philosophy",
+   "topics": [
+    "Stoicism",
+    "Ethics",
+    "Resilience"
+   ],
+   "summary": "Private notes that a Roman emperor wrote to steady himself while running an empire and fighting a long war. They were never meant for readers.",
+   "why": "You watch a powerful person remind himself, again and again, of things he already knows. It is the most honest account of self-command we have.",
+   "gutenberg": 15877,
+   "standardEbooks": "marcus-aurelius/meditations/george-long",
+   "language": "en"
+  },
+  {
+   "id": "pg-45109",
+   "title": "The Enchiridion",
+   "author": "Epictetus",
+   "authorBirth": 55,
+   "authorDeath": 135,
+   "translator": "Thomas Wentworth Higginson",
+   "year": 125,
+   "subject": "philosophy",
+   "topics": [
+    "Stoicism",
+    "Discipline"
+   ],
+   "summary": "A short handbook of Stoic practice, set down by a pupil from the talks of a teacher who had been born a slave.",
+   "why": "It opens with one distinction, between what is up to you and what is not, and works out nearly everything from there. You can read it in an hour and use it for years.",
+   "gutenberg": 45109,
+   "language": "en"
+  },
+  {
+   "id": "pg-10661",
+   "title": "A Selection from the Discourses",
+   "author": "Epictetus",
+   "authorBirth": 55,
+   "authorDeath": 135,
+   "translator": "George Long",
+   "year": 108,
+   "subject": "philosophy",
+   "topics": [
+    "Stoicism",
+    "Ethics"
+   ],
+   "summary": "Classroom talks by Epictetus, full of blunt questions and everyday examples, with the Encheiridion added at the end.",
+   "why": "Where the handbook gives you the rules, the talks show the teacher arguing for them with real, reluctant students.",
+   "gutenberg": 10661,
+   "language": "en"
+  },
+  {
+   "id": "pg-56075",
+   "title": "Morals: Of a Happy Life, Benefits, Anger and Clemency",
+   "author": "Seneca",
+   "authorBirth": -5,
+   "authorDeath": 65,
+   "translator": "Roger L’Estrange",
+   "year": 65,
+   "subject": "philosophy",
+   "topics": [
+    "Stoicism",
+    "Emotion",
+    "Ethics"
+   ],
+   "summary": "Seneca’s essays on happiness, gratitude and the control of anger, in a lively seventeenth-century paraphrase.",
+   "why": "His pages on anger, how it starts, how it feeds itself and why delay is the best remedy, are still useful before a difficult conversation.",
+   "gutenberg": 56075,
+   "language": "en"
+  },
+  {
+   "id": "pg-1497",
+   "title": "The Republic",
+   "author": "Plato",
+   "authorBirth": -428,
+   "authorDeath": -348,
+   "translator": "Benjamin Jowett",
+   "year": -375,
+   "subject": "philosophy",
+   "topics": [
+    "Ethics",
+    "Statecraft",
+    "First principles"
+   ],
+   "summary": "Socrates and his friends set out to define justice and end up designing a city, an education and a picture of the soul.",
+   "why": "The cave, the ship of state and the ring that makes its wearer invisible all come from here. Read it for the questions rather than the blueprint.",
+   "gutenberg": 1497,
+   "language": "en"
+  },
+  {
+   "id": "pg-8438",
+   "title": "The Nicomachean Ethics",
+   "author": "Aristotle",
+   "authorBirth": -385,
+   "authorDeath": -323,
+   "year": -340,
+   "subject": "philosophy",
+   "topics": [
+    "Ethics",
+    "Habit"
+   ],
+   "summary": "Aristotle asks what a good human life consists of, and answers that character is built by what we repeatedly do.",
+   "why": "This is the source of the idea that virtue is a skill you practise, and that most virtues sit between two ways of going wrong.",
+   "gutenberg": 8438,
+   "language": "en"
+  },
+  {
+   "id": "pg-59",
+   "title": "Discourse on the Method",
+   "author": "René Descartes",
+   "authorBirth": 1596,
+   "authorDeath": 1650,
+   "translator": "John Veitch",
+   "year": 1637,
+   "subject": "philosophy",
+   "topics": [
+    "First principles",
+    "Critical thinking"
+   ],
+   "summary": "Descartes explains how he threw out everything he could doubt and rebuilt his knowledge from what was left.",
+   "why": "It gives four plain rules for thinking a problem through, and the famous sentence arrives in its proper setting. It is also surprisingly short.",
+   "gutenberg": 59,
+   "language": "en"
+  },
+  {
+   "id": "pg-9662",
+   "title": "An Enquiry Concerning Human Understanding",
+   "author": "David Hume",
+   "authorBirth": 1711,
+   "authorDeath": 1776,
+   "year": 1748,
+   "subject": "philosophy",
+   "topics": [
+    "Critical thinking",
+    "Logic"
+   ],
+   "summary": "Hume examines where our ideas come from and why we expect the future to resemble the past.",
+   "why": "After Hume it is difficult to be careless with the word because. He is also one of the clearest writers philosophy has produced.",
+   "gutenberg": 9662,
+   "standardEbooks": "david-hume/an-enquiry-concerning-human-understanding",
+   "language": "en"
+  },
+  {
+   "id": "pg-5827",
+   "title": "The Problems of Philosophy",
+   "author": "Bertrand Russell",
+   "authorBirth": 1872,
+   "authorDeath": 1970,
+   "year": 1912,
+   "subject": "philosophy",
+   "topics": [
+    "Critical thinking",
+    "Logic"
+   ],
+   "summary": "A brief guided tour of what we can know, starting with the table in front of you.",
+   "why": "This is still one of the best first books in philosophy. The last chapter, on what philosophy is for, is worth the whole.",
+   "gutenberg": 5827,
+   "standardEbooks": "bertrand-russell/the-problems-of-philosophy",
+   "language": "en"
+  },
+  {
+   "id": "pg-34901",
+   "title": "On Liberty",
+   "author": "John Stuart Mill",
+   "authorBirth": 1806,
+   "authorDeath": 1873,
+   "year": 1859,
+   "subject": "philosophy",
+   "topics": [
+    "Ethics",
+    "Critical thinking"
+   ],
+   "summary": "Mill argues for the freedom to think, speak and live as you choose, so long as you do not harm others.",
+   "why": "The second chapter makes the strongest case ever written for listening to people you think are wrong.",
+   "gutenberg": 34901,
+   "standardEbooks": "john-stuart-mill/on-liberty",
+   "language": "en"
+  },
+  {
+   "id": "pg-205",
+   "title": "Walden, and Civil Disobedience",
+   "author": "Henry David Thoreau",
+   "authorBirth": 1817,
+   "authorDeath": 1862,
+   "year": 1854,
+   "subject": "philosophy",
+   "topics": [
+    "Independence",
+    "Focus"
+   ],
+   "summary": "Thoreau’s account of two years in a cabin he built beside a pond, printed here with his essay on conscience and the state.",
+   "why": "He asks what each thing you own costs in life rather than money. You may not move to the woods, but the question stays.",
+   "gutenberg": 205,
+   "language": "en"
+  },
+  {
+   "id": "pg-2944",
+   "title": "Essays: First Series",
+   "author": "Ralph Waldo Emerson",
+   "authorBirth": 1803,
+   "authorDeath": 1882,
+   "year": 1841,
+   "subject": "philosophy",
+   "topics": [
+    "Confidence",
+    "Independence"
+   ],
+   "summary": "Twelve essays by the American transcendentalist, among them Self-Reliance, Compensation and Friendship.",
+   "why": "Self-Reliance is a bracing argument for trusting your own judgement before the world has approved it.",
+   "gutenberg": 2944,
+   "language": "en"
+  },
+  {
+   "id": "pg-3600",
+   "title": "Essays",
+   "author": "Michel de Montaigne",
+   "authorBirth": 1533,
+   "authorDeath": 1592,
+   "translator": "Charles Cotton",
+   "year": 1580,
+   "subject": "philosophy",
+   "topics": [
+    "Human nature",
+    "Critical thinking"
+   ],
+   "summary": "The French magistrate who invented the essay writes about fear, friendship, idleness, thumbs, death and himself.",
+   "why": "This is the best company on the shelf. Dip in anywhere: he thinks aloud, changes his mind and never pretends to have finished.",
+   "gutenberg": 3600,
+   "language": "en"
+  },
+  {
+   "id": "pg-4363",
+   "title": "Beyond Good and Evil",
+   "author": "Friedrich Nietzsche",
+   "authorBirth": 1844,
+   "authorDeath": 1900,
+   "translator": "Helen Zimmern",
+   "year": 1886,
+   "subject": "philosophy",
+   "topics": [
+    "Ethics",
+    "Critical thinking"
+   ],
+   "summary": "Nietzsche attacks the assumptions behind Western morality and philosophy in sharp, numbered bursts.",
+   "why": "He is best read as an examiner rather than a guide. He will find the beliefs you hold only because everyone around you does.",
+   "gutenberg": 4363,
+   "standardEbooks": "friedrich-nietzsche/beyond-good-and-evil/helen-zimmern",
+   "language": "en"
+  },
+  {
+   "id": "pg-14328",
+   "title": "The Consolation of Philosophy",
+   "author": "Boethius",
+   "authorBirth": 480,
+   "authorDeath": 525,
+   "translator": "H. R. James",
+   "year": 524,
+   "subject": "philosophy",
+   "topics": [
+    "Resilience",
+    "Ethics"
+   ],
+   "summary": "Awaiting execution, a Roman statesman imagines Philosophy visiting his cell to argue him out of despair.",
+   "why": "Few books have been tested so severely by their own circumstances. Its picture of fortune’s turning wheel is worth keeping for bad years.",
+   "gutenberg": 14328,
+   "standardEbooks": "boethius/the-consolation-of-philosophy/h-r-james",
+   "language": "en"
+  },
+  {
+   "id": "pg-10731",
+   "title": "The Art of Controversy",
+   "author": "Arthur Schopenhauer",
+   "authorBirth": 1788,
+   "authorDeath": 1860,
+   "translator": "T. Bailey Saunders",
+   "year": 1831,
+   "subject": "philosophy",
+   "topics": [
+    "Logic",
+    "Persuasion"
+   ],
+   "summary": "A dry, funny catalogue of the tricks people use to win arguments regardless of the truth, with other short essays.",
+   "why": "Learn the thirty-eight stratagems so that you notice them being used on you, and catch yourself reaching for them.",
+   "gutenberg": 10731,
+   "language": "en"
+  },
+  {
+   "id": "pg-37423",
+   "title": "How We Think",
+   "author": "John Dewey",
+   "authorBirth": 1859,
+   "authorDeath": 1952,
+   "year": 1910,
+   "subject": "philosophy",
+   "topics": [
+    "Critical thinking",
+    "Logic"
+   ],
+   "summary": "Dewey describes what happens when thinking goes well: a felt difficulty, a suspended judgement, a tested idea.",
+   "why": "Much of what is now taught as critical thinking begins here. It will make you slower to conclude, which is the point.",
+   "gutenberg": 37423,
+   "language": "en"
+  },
+  {
+   "id": "pg-57628",
+   "title": "The Principles of Psychology, Volume 1",
+   "author": "William James",
+   "authorBirth": 1842,
+   "authorDeath": 1910,
+   "year": 1890,
+   "subject": "psychology",
+   "topics": [
+    "Habit",
+    "Human nature"
+   ],
+   "summary": "The founding work of American psychology, covering habit, attention, the self and the stream of thought.",
+   "why": "Turn first to the chapter on habit. More than a century of research has filled in the details without improving on the advice.",
+   "gutenberg": 57628,
+   "language": "en"
+  },
+  {
+   "id": "pg-16287",
+   "title": "Talks to Teachers on Psychology",
+   "author": "William James",
+   "authorBirth": 1842,
+   "authorDeath": 1910,
+   "year": 1899,
+   "subject": "psychology",
+   "topics": [
+    "Habit",
+    "Focus"
+   ],
+   "summary": "James turns his great textbook into plain talks on habit, attention, memory and will, with three further talks to students.",
+   "why": "If the Principles is too long, start here. The talk called On a Certain Blindness in Human Beings is a small masterpiece on empathy.",
+   "gutenberg": 16287,
+   "language": "en"
+  },
+  {
+   "id": "pg-445",
+   "title": "The Crowd: A Study of the Popular Mind",
+   "author": "Gustave Le Bon",
+   "authorBirth": 1841,
+   "authorDeath": 1931,
+   "year": 1895,
+   "subject": "psychology",
+   "topics": [
+    "Crowds",
+    "Persuasion"
+   ],
+   "summary": "An early and influential study of what happens to individual judgement inside a crowd.",
+   "why": "Parts of it are dated and prejudiced, and it was admired by people who misused it. That is a reason to know what it says about slogans, repetition and contagion.",
+   "gutenberg": 445,
+   "standardEbooks": "gustave-le-bon/the-crowd/t-fisher-unwin-ltd",
+   "language": "en"
+  },
+  {
+   "id": "pg-24518",
+   "title": "Extraordinary Popular Delusions and the Madness of Crowds",
+   "author": "Charles Mackay",
+   "authorBirth": 1814,
+   "authorDeath": 1889,
+   "year": 1841,
+   "subject": "psychology",
+   "topics": [
+    "Crowds",
+    "Cognitive bias",
+    "Markets"
+   ],
+   "summary": "Tulips, the South Sea Bubble, alchemy, witch-hunts and haunted houses: a lively history of people losing their heads together.",
+   "why": "Read the first three chapters before you make any investment that everyone is excited about. Historians have since softened some of its stories, but not the pattern.",
+   "gutenberg": 24518,
+   "language": "en"
+  },
+  {
+   "id": "pg-15489",
+   "title": "Dream Psychology",
+   "author": "Sigmund Freud",
+   "authorBirth": 1856,
+   "authorDeath": 1939,
+   "translator": "M. D. Eder",
+   "year": 1920,
+   "subject": "psychology",
+   "topics": [
+    "Emotion",
+    "Human nature"
+   ],
+   "summary": "Freud’s own short introduction to his theory that dreams are disguised wishes.",
+   "why": "Little of the theory survived testing, yet it changed how people talk about their inner lives. This is the quickest way to see what he claimed.",
+   "gutenberg": 15489,
+   "language": "en"
+  },
+  {
+   "id": "pg-67332",
+   "title": "Psychopathology of Everyday Life",
+   "author": "Sigmund Freud",
+   "authorBirth": 1856,
+   "authorDeath": 1939,
+   "translator": "A. A. Brill",
+   "year": 1901,
+   "subject": "psychology",
+   "topics": [
+    "Human nature",
+    "Cognitive bias"
+   ],
+   "summary": "Freud on forgotten names, slips of the tongue, lost objects and what they might give away.",
+   "why": "It is his most entertaining book. Doubt the explanations if you like; you will still start noticing the slips.",
+   "gutenberg": 67332,
+   "language": "en"
+  },
+  {
+   "id": "pg-1227",
+   "title": "The Expression of the Emotions in Man and Animals",
+   "author": "Charles Darwin",
+   "authorBirth": 1809,
+   "authorDeath": 1882,
+   "year": 1872,
+   "subject": "psychology",
+   "topics": [
+    "Emotion",
+    "Evolution"
+   ],
+   "summary": "Darwin studies how fear, joy, anger and shame show themselves in faces and bodies, across cultures and species.",
+   "why": "A model of patient observation, and the beginning of the modern study of emotion.",
+   "gutenberg": 1227,
+   "language": "en"
+  },
+  {
+   "id": "pg-6456",
+   "title": "Public Opinion",
+   "author": "Walter Lippmann",
+   "authorBirth": 1889,
+   "authorDeath": 1974,
+   "year": 1922,
+   "subject": "psychology",
+   "topics": [
+    "Cognitive bias",
+    "Crowds",
+    "Decision-making"
+   ],
+   "summary": "Lippmann explains why we act on the pictures in our heads rather than on the world outside.",
+   "why": "He gave the word stereotype its modern meaning. Written about newspapers in 1922, it reads like a description of your phone.",
+   "gutenberg": 6456,
+   "language": "en"
+  },
+  {
+   "id": "pg-67363",
+   "title": "The Theory of Moral Sentiments",
+   "author": "Adam Smith",
+   "authorBirth": 1723,
+   "authorDeath": 1790,
+   "year": 1759,
+   "subject": "psychology",
+   "topics": [
+    "Emotion",
+    "Ethics",
+    "Human nature"
+   ],
+   "summary": "Before he wrote about markets, Smith wrote about sympathy: how we feel for others and learn to see ourselves through their eyes.",
+   "why": "Its impartial spectator is a practical tool for judging your own conduct. It also corrects the usual caricature of its author.",
+   "gutenberg": 67363,
+   "standardEbooks": "adam-smith/the-theory-of-moral-sentiments",
+   "language": "en"
+  },
+  {
+   "id": "pg-53453",
+   "title": "Instincts of the Herd in Peace and War",
+   "author": "Wilfred Trotter",
+   "authorBirth": 1872,
+   "authorDeath": 1939,
+   "year": 1916,
+   "subject": "psychology",
+   "topics": [
+    "Crowds",
+    "Human nature"
+   ],
+   "summary": "A surgeon’s reflections on the pull of the group, and on why sensible people defend opinions they never examined.",
+   "why": "The early chapters show how a belief you merely absorbed can feel exactly like one you reasoned out.",
+   "gutenberg": 53453,
+   "language": "en"
+  },
+  {
+   "id": "pg-621",
+   "title": "The Varieties of Religious Experience",
+   "author": "William James",
+   "authorBirth": 1842,
+   "authorDeath": 1910,
+   "year": 1902,
+   "subject": "psychology",
+   "topics": [
+    "Emotion",
+    "Human nature"
+   ],
+   "summary": "Lectures on conversion, despair, saintliness and mystical states, drawn from hundreds of first-hand accounts.",
+   "why": "James takes other people’s inner lives seriously without asking you to share their beliefs. It is a lesson in listening.",
+   "gutenberg": 621,
+   "standardEbooks": "william-james/the-varieties-of-religious-experience",
+   "language": "en"
+  },
+  {
+   "id": "pg-6435",
+   "title": "The Principles of Scientific Management",
+   "author": "Frederick Winslow Taylor",
+   "authorBirth": 1856,
+   "authorDeath": 1915,
+   "year": 1911,
+   "subject": "business",
+   "topics": [
+    "Management"
+   ],
+   "summary": "Taylor argues that work should be studied, measured and redesigned rather than left to custom.",
+   "why": "Nearly every modern workplace either follows this book or is reacting against it. Notice both what it gains and whom it forgets.",
+   "gutenberg": 6435,
+   "language": "en"
+  },
+  {
+   "id": "pg-7213",
+   "title": "My Life and Work",
+   "author": "Henry Ford",
+   "authorBirth": 1863,
+   "authorDeath": 1947,
+   "year": 1922,
+   "subject": "business",
+   "topics": [
+    "Entrepreneurship",
+    "Management",
+    "Founders"
+   ],
+   "summary": "Ford’s account of the Model T, the assembly line and his views on price, waste and wages.",
+   "why": "His reasoning about cutting prices first and finding the costs afterwards is still striking. Read it knowing that he also published ugly antisemitism elsewhere.",
+   "gutenberg": 7213,
+   "language": "en"
+  },
+  {
+   "id": "pg-17090",
+   "title": "Random Reminiscences of Men and Events",
+   "author": "John D. Rockefeller",
+   "authorBirth": 1839,
+   "authorDeath": 1937,
+   "year": 1909,
+   "subject": "business",
+   "topics": [
+    "Entrepreneurship",
+    "Leadership",
+    "Founders"
+   ],
+   "summary": "The founder of Standard Oil looks back on partners, credit, competition and giving money away.",
+   "why": "It is one side of a disputed story, told calmly. The passages on partnership and on keeping accurate books are the most useful.",
+   "gutenberg": 17090,
+   "language": "en"
+  },
+  {
+   "id": "pg-21959",
+   "title": "Letters from a Self-Made Merchant to His Son",
+   "author": "George Horace Lorimer",
+   "authorBirth": 1869,
+   "authorDeath": 1937,
+   "year": 1902,
+   "subject": "business",
+   "topics": [
+    "Management",
+    "Sales",
+    "Leadership"
+   ],
+   "summary": "Invented letters from a Chicago pork packer to a son who is spending too much at Harvard.",
+   "why": "This is business advice disguised as comedy: on hiring, on salesmen who talk too much, on being promoted and staying liked.",
+   "gutenberg": 21959,
+   "language": "en"
+  },
+  {
+   "id": "pg-1319",
+   "title": "Increasing Human Efficiency in Business",
+   "author": "Walter Dill Scott",
+   "authorBirth": 1869,
+   "authorDeath": 1955,
+   "year": 1911,
+   "subject": "business",
+   "topics": [
+    "Management",
+    "Marketing",
+    "Habit"
+   ],
+   "summary": "One of the first industrial psychologists looks at imitation, competition, loyalty, concentration and pay as reasons people work well.",
+   "why": "It is an early attempt to answer a question every manager still has: what makes someone want to do good work?",
+   "gutenberg": 1319,
+   "language": "en"
+  },
+  {
+   "id": "pg-61364",
+   "title": "Crystallizing Public Opinion",
+   "author": "Edward L. Bernays",
+   "authorBirth": 1891,
+   "authorDeath": 1995,
+   "year": 1923,
+   "subject": "business",
+   "topics": [
+    "Marketing",
+    "Persuasion"
+   ],
+   "summary": "The first book on public relations, by the man who largely invented the trade.",
+   "why": "Useful to anyone who has something to sell, and more useful to anyone being sold to.",
+   "gutenberg": 61364,
+   "language": "en"
+  },
+  {
+   "id": "pg-12811",
+   "title": "The Human Machine",
+   "author": "Arnold Bennett",
+   "authorBirth": 1867,
+   "authorDeath": 1931,
+   "year": 1908,
+   "subject": "growth",
+   "topics": [
+    "Habit",
+    "Discipline"
+   ],
+   "summary": "A cheerful series of short chapters on running your own brain as carefully as people maintain a motor car.",
+   "why": "Bennett is funny about how much we complain and how little we practise. His point is that calm is a habit you can train.",
+   "gutenberg": 12811,
+   "language": "en"
+  },
+  {
+   "id": "pg-2274",
+   "title": "How to Live on Twenty-Four Hours a Day",
+   "author": "Arnold Bennett",
+   "authorBirth": 1867,
+   "authorDeath": 1931,
+   "year": 1908,
+   "subject": "growth",
+   "topics": [
+    "Time",
+    "Focus"
+   ],
+   "summary": "A witty little book for people who feel that their real life has been squeezed out by work.",
+   "why": "It asks for ninety minutes, three evenings a week. The advice on starting small and not becoming a prig about it is excellent.",
+   "gutenberg": 2274,
+   "language": "en"
+  },
+  {
+   "id": "pg-4507",
+   "title": "As a Man Thinketh",
+   "author": "James Allen",
+   "authorBirth": 1864,
+   "authorDeath": 1912,
+   "year": 1903,
+   "subject": "growth",
+   "topics": [
+    "Confidence",
+    "Discipline"
+   ],
+   "summary": "A pocket-sized essay on how habits of thought shape character and circumstance.",
+   "why": "It overstates its case, since circumstances are not only made of thoughts. As a morning reminder about where attention goes, it has earned its long life.",
+   "gutenberg": 4507,
+   "language": "en"
+  },
+  {
+   "id": "pg-935",
+   "title": "Self-Help",
+   "author": "Samuel Smiles",
+   "authorBirth": 1812,
+   "authorDeath": 1904,
+   "year": 1859,
+   "subject": "growth",
+   "topics": [
+    "Discipline",
+    "Resilience",
+    "Inventors"
+   ],
+   "summary": "The book that named the genre: hundreds of brief lives of engineers, potters, artists and inventors who kept going.",
+   "why": "Read it for the stories. Wedgwood and Watt fail often enough here to be encouraging.",
+   "gutenberg": 935,
+   "language": "en"
+  },
+  {
+   "id": "pg-1570",
+   "title": "The Power of Concentration",
+   "author": "Theron Q. Dumont",
+   "authorBirth": 1862,
+   "authorDeath": 1932,
+   "year": 1918,
+   "subject": "growth",
+   "topics": [
+    "Focus",
+    "Discipline"
+   ],
+   "summary": "Twenty lessons on training attention, written by William Walker Atkinson under a pen name.",
+   "why": "The theory is of its time, but the exercises, such as sitting still or watching a second hand, are simple and harder than they sound.",
+   "gutenberg": 1570,
+   "language": "en"
+  },
+  {
+   "id": "pg-368",
+   "title": "Acres of Diamonds",
+   "author": "Russell H. Conwell",
+   "authorBirth": 1843,
+   "authorDeath": 1925,
+   "year": 1890,
+   "subject": "growth",
+   "topics": [
+    "Confidence",
+    "Entrepreneurship"
+   ],
+   "summary": "A lecture delivered more than six thousand times, built on the tale of a farmer who sold his land to search for diamonds.",
+   "why": "The moral is to look hard at what is already under your feet. It is worth an evening before any dramatic change of plan.",
+   "gutenberg": 368,
+   "language": "en"
+  },
+  {
+   "id": "pg-10715",
+   "title": "Counsels and Maxims",
+   "author": "Arthur Schopenhauer",
+   "authorBirth": 1788,
+   "authorDeath": 1860,
+   "translator": "T. Bailey Saunders",
+   "year": 1851,
+   "subject": "growth",
+   "topics": [
+    "Resilience",
+    "Independence"
+   ],
+   "summary": "The great pessimist gives practical advice on contentment, solitude, friends, enemies and growing older.",
+   "why": "He aims at avoiding misery rather than chasing joy, and he is oddly cheering company.",
+   "gutenberg": 10715,
+   "language": "en"
+  },
+  {
+   "id": "pg-575",
+   "title": "Essays",
+   "author": "Francis Bacon",
+   "authorBirth": 1561,
+   "authorDeath": 1626,
+   "year": 1625,
+   "subject": "growth",
+   "topics": [
+    "Critical thinking",
+    "Leadership",
+    "Time"
+   ],
+   "summary": "Fifty-eight compressed essays on studies, ambition, delay, friendship, envy and power.",
+   "why": "Hardly a sentence is wasted. Of Studies tells you in two pages how to read everything else in this library.",
+   "gutenberg": 575,
+   "language": "en"
+  },
+  {
+   "id": "pg-8581",
+   "title": "The Art of Money Getting",
+   "author": "P. T. Barnum",
+   "authorBirth": 1810,
+   "authorDeath": 1891,
+   "year": 1880,
+   "subject": "finance",
+   "topics": [
+    "Personal finance",
+    "Entrepreneurship"
+   ],
+   "summary": "The showman’s golden rules for making money and, more to the point, for keeping it.",
+   "why": "Avoid debt, persevere, do not scatter your powers, be polite. It is unglamorous advice from a very glamorous man.",
+   "gutenberg": 8581,
+   "standardEbooks": "p-t-barnum/the-art-of-money-getting",
+   "language": "en"
+  },
+  {
+   "id": "pg-43855",
+   "title": "The Way to Wealth",
+   "author": "Benjamin Franklin",
+   "authorBirth": 1706,
+   "authorDeath": 1790,
+   "year": 1758,
+   "subject": "finance",
+   "topics": [
+    "Personal finance",
+    "Discipline"
+   ],
+   "summary": "Franklin strings the best proverbs of Poor Richard’s Almanack into one old man’s speech on thrift and industry.",
+   "why": "It takes ten minutes, and you will recognise half of it, because the English language kept it.",
+   "gutenberg": 43855,
+   "language": "en"
+  },
+  {
+   "id": "pg-14418",
+   "title": "Thrift",
+   "author": "Samuel Smiles",
+   "authorBirth": 1812,
+   "authorDeath": 1904,
+   "year": 1875,
+   "subject": "finance",
+   "topics": [
+    "Personal finance",
+    "Independence"
+   ],
+   "summary": "Smiles on saving, small economies, insurance and the independence that a little money in reserve can buy.",
+   "why": "Its best thought is that saving is not about money but about not having to do as you are told.",
+   "gutenberg": 14418,
+   "language": "en"
+  },
+  {
+   "id": "pg-59844",
+   "title": "The Science of Getting Rich",
+   "author": "Wallace D. Wattles",
+   "authorBirth": 1860,
+   "authorDeath": 1911,
+   "year": 1910,
+   "subject": "finance",
+   "topics": [
+    "Personal finance"
+   ],
+   "summary": "The slim New Thought book behind a century of positive-thinking bestsellers.",
+   "why": "It is here as a primary source rather than as a recommendation. Read it to see where the idea of attracting wealth comes from, and test each claim against Bagehot.",
+   "gutenberg": 59844,
+   "language": "en"
+  },
+  {
+   "id": "pg-3300",
+   "title": "The Wealth of Nations",
+   "author": "Adam Smith",
+   "authorBirth": 1723,
+   "authorDeath": 1790,
+   "year": 1776,
+   "subject": "finance",
+   "topics": [
+    "Economics",
+    "Markets"
+   ],
+   "summary": "The founding work of economics: the division of labour, prices, wages, trade, and what governments should and should not do.",
+   "why": "The first ten chapters carry most of the famous ideas. Smith is far more suspicious of merchants than his reputation suggests.",
+   "gutenberg": 3300,
+   "standardEbooks": "adam-smith/the-wealth-of-nations",
+   "language": "en"
+  },
+  {
+   "id": "pg-4359",
+   "title": "Lombard Street",
+   "author": "Walter Bagehot",
+   "authorBirth": 1826,
+   "authorDeath": 1877,
+   "year": 1873,
+   "subject": "finance",
+   "topics": [
+    "Markets",
+    "Economics"
+   ],
+   "summary": "A clear description of how the London money market worked, and of what a central bank should do in a panic.",
+   "why": "Central bankers were still quoting it in 2008. It is the best explanation of why banks depend on confidence.",
+   "gutenberg": 4359,
+   "language": "en"
+  },
+  {
+   "id": "pg-15776",
+   "title": "The Economic Consequences of the Peace",
+   "author": "John Maynard Keynes",
+   "authorBirth": 1883,
+   "authorDeath": 1946,
+   "year": 1919,
+   "subject": "finance",
+   "topics": [
+    "Economics",
+    "Statecraft"
+   ],
+   "summary": "Keynes resigned from the Paris peace talks and wrote this furious warning about what the treaty would do to Europe.",
+   "why": "It pairs portraits of statesmen with hard arithmetic, and shows how economics turns into politics.",
+   "gutenberg": 15776,
+   "standardEbooks": "john-maynard-keynes/the-economic-consequences-of-the-peace",
+   "language": "en"
+  },
+  {
+   "id": "pg-60979",
+   "title": "Reminiscences of a Stock Operator",
+   "author": "Edwin Lefèvre",
+   "authorBirth": 1871,
+   "authorDeath": 1943,
+   "year": 1923,
+   "subject": "finance",
+   "topics": [
+    "Investing",
+    "Markets",
+    "Emotion"
+   ],
+   "summary": "The lightly fictionalised memoirs of the speculator Jesse Livermore, who made and lost several fortunes.",
+   "why": "Traders love it for the tactics. The deeper lesson is about temperament, and about how rarely being right is enough.",
+   "gutenberg": 60979,
+   "language": "en"
+  },
+  {
+   "id": "pg-833",
+   "title": "The Theory of the Leisure Class",
+   "author": "Thorstein Veblen",
+   "authorBirth": 1857,
+   "authorDeath": 1929,
+   "year": 1899,
+   "subject": "finance",
+   "topics": [
+    "Economics",
+    "Human nature"
+   ],
+   "summary": "The book that coined conspicuous consumption, on why people spend to be seen spending.",
+   "why": "The prose is deadpan and dense, and the joke is on all of us. It may be the best budgeting book never sold as one.",
+   "gutenberg": 833,
+   "standardEbooks": "thorstein-veblen/the-theory-of-the-leisure-class",
+   "language": "en"
+  },
+  {
+   "id": "pg-55308",
+   "title": "Progress and Poverty",
+   "author": "Henry George",
+   "authorBirth": 1839,
+   "authorDeath": 1897,
+   "year": 1879,
+   "subject": "finance",
+   "topics": [
+    "Economics"
+   ],
+   "summary": "George asks why poverty persists amid growing wealth, and finds the answer in the ownership of land.",
+   "why": "Once read by millions, and still debated by economists. It is a fine example of one question pursued all the way down.",
+   "gutenberg": 55308,
+   "standardEbooks": "henry-george/progress-and-poverty",
+   "language": "en"
+  },
+  {
+   "id": "pg-16317",
+   "title": "The Art of Public Speaking",
+   "author": "Dale Carnegie and J. Berg Esenwein",
+   "authorBirth": 1867,
+   "authorDeath": 1946,
+   "year": 1915,
+   "subject": "communication",
+   "topics": [
+    "Public speaking",
+    "Persuasion"
+   ],
+   "summary": "A complete course in speaking to an audience: nerves, emphasis, pace, gesture, preparation and practice speeches.",
+   "why": "It begins with the sound observation that you learn to swim by getting into the water. The exercises are the book, so do some.",
+   "gutenberg": 16317,
+   "language": "en"
+  },
+  {
+   "id": "pg-37134",
+   "title": "The Elements of Style",
+   "author": "William Strunk Jr.",
+   "authorBirth": 1869,
+   "authorDeath": 1946,
+   "year": 1918,
+   "subject": "communication",
+   "topics": [
+    "Writing"
+   ],
+   "summary": "The original forty-page rulebook that a Cornell professor printed for his own students.",
+   "why": "Omit needless words. Treat it as strong advice from a good editor rather than as law.",
+   "gutenberg": 37134,
+   "language": "en"
+  },
+  {
+   "id": "pg-17470",
+   "title": "On the Art of Writing",
+   "author": "Arthur Quiller-Couch",
+   "authorBirth": 1863,
+   "authorDeath": 1944,
+   "year": 1916,
+   "subject": "communication",
+   "topics": [
+    "Writing"
+   ],
+   "summary": "Cambridge lectures on writing clearly and accurately, with a celebrated attack on jargon.",
+   "why": "The lecture on jargon could be pinned up in any office today. It is also the source of the advice to murder your darlings.",
+   "gutenberg": 17470,
+   "language": "en"
+  },
+  {
+   "id": "pg-6409",
+   "title": "How to Speak and Write Correctly",
+   "author": "Joseph Devlin",
+   "year": 1910,
+   "subject": "communication",
+   "topics": [
+    "Writing",
+    "Public speaking"
+   ],
+   "summary": "A plain manual of grammar, usage, letter writing and common mistakes.",
+   "why": "Some rules have relaxed since 1910. The advice to choose the simple word has not.",
+   "gutenberg": 6409,
+   "language": "en"
+  },
+  {
+   "id": "pg-17476",
+   "title": "Talks on Talking",
+   "author": "Grenville Kleiser",
+   "authorBirth": 1868,
+   "authorDeath": 1953,
+   "year": 1916,
+   "subject": "communication",
+   "topics": [
+    "Relationships",
+    "Public speaking"
+   ],
+   "summary": "Short chapters on conversation, voice, tact and the bores we all hope we are not.",
+   "why": "It is a gentle mirror. The list of types of talker is uncomfortable in the right way.",
+   "gutenberg": 17476,
+   "language": "en"
+  },
+  {
+   "id": "pg-27830",
+   "title": "Conversation",
+   "author": "Mary Greer Conklin",
+   "authorBirth": 1870,
+   "authorDeath": 1943,
+   "year": 1912,
+   "subject": "communication",
+   "topics": [
+    "Relationships"
+   ],
+   "summary": "A small book on what to say, what to leave unsaid and how to draw other people out.",
+   "why": "Conklin understands that good conversation is mostly attention, and she explains how to pay it.",
+   "gutenberg": 27830,
+   "language": "en"
+  },
+  {
+   "id": "pg-16579",
+   "title": "On the Art of Reading",
+   "author": "Arthur Quiller-Couch",
+   "authorBirth": 1863,
+   "authorDeath": 1944,
+   "year": 1920,
+   "subject": "communication",
+   "topics": [
+    "Writing",
+    "Storytelling"
+   ],
+   "summary": "Lectures on how to read well and how literature should be taught.",
+   "why": "A companion for anyone building a reading life. He is against duty and in favour of delight.",
+   "gutenberg": 16579,
+   "language": "en"
+  },
+  {
+   "id": "pg-216",
+   "title": "Tao Te Ching",
+   "author": "Laozi",
+   "translator": "James Legge",
+   "year": -400,
+   "subject": "wisdom",
+   "topics": [
+    "Taoism"
+   ],
+   "summary": "Eighty-one brief poems about the Way, about yielding, and about governing by not forcing.",
+   "why": "Legge’s version is scholarly rather than lyrical. Read one chapter a day and let it puzzle you.",
+   "gutenberg": 216,
+   "standardEbooks": "laozi/tao-te-ching/james-legge",
+   "language": "en"
+  },
+  {
+   "id": "pg-59709",
+   "title": "Chuang Tzu",
+   "author": "Zhuangzi",
+   "translator": "Herbert A. Giles",
+   "year": -300,
+   "subject": "wisdom",
+   "topics": [
+    "Taoism"
+   ],
+   "summary": "The funniest book in Chinese philosophy: butterflies, useless trees and a cook who never blunts his knife.",
+   "why": "It loosens your grip on being right. The story of the useless tree is a kindness to anyone who feels unproductive.",
+   "gutenberg": 59709,
+   "language": "en"
+  },
+  {
+   "id": "pg-2017",
+   "title": "The Dhammapada",
+   "author": "Buddhist canon",
+   "translator": "F. Max Müller",
+   "year": -300,
+   "subject": "wisdom",
+   "topics": [
+    "Buddhism",
+    "Discipline"
+   ],
+   "summary": "Verses on the mind, anger, craving and the path, gathered from the earliest Buddhist scriptures.",
+   "why": "These are short sayings you can carry about. The opening verses, on how the mind shapes experience, are worth learning by heart.",
+   "gutenberg": 2017,
+   "language": "en"
+  },
+  {
+   "id": "pg-35895",
+   "title": "The Gospel of Buddha",
+   "author": "Paul Carus",
+   "authorBirth": 1852,
+   "authorDeath": 1919,
+   "year": 1894,
+   "subject": "wisdom",
+   "topics": [
+    "Buddhism"
+   ],
+   "summary": "The life and sayings of the Buddha, arranged from many old sources into one continuous story.",
+   "why": "An easy way in for newcomers. It is a Western compilation rather than a scripture, and it says so.",
+   "gutenberg": 35895,
+   "language": "en"
+  },
+  {
+   "id": "pg-2388",
+   "title": "The Bhagavad Gita",
+   "author": "Hindu canon",
+   "translator": "Edwin Arnold",
+   "year": -200,
+   "subject": "wisdom",
+   "topics": [
+    "Hinduism",
+    "Ethics",
+    "Discipline"
+   ],
+   "summary": "On the edge of battle a warrior loses his nerve, and his charioteer, who is Krishna, teaches him about duty, action and devotion.",
+   "why": "Its great theme is doing your work fully without clinging to the result. Arnold’s Victorian verse was the version Gandhi first read.",
+   "gutenberg": 2388,
+   "language": "en"
+  },
+  {
+   "id": "pg-3283",
+   "title": "The Upanishads",
+   "author": "Hindu canon",
+   "translator": "Swami Paramananda",
+   "year": -500,
+   "subject": "wisdom",
+   "topics": [
+    "Hinduism",
+    "First principles"
+   ],
+   "summary": "Three of the shorter Upanishads, with a commentary for general readers.",
+   "why": "These dialogues ask what in us is lasting. The Katha, in which a boy questions Death himself, is the place to begin.",
+   "gutenberg": 3283,
+   "language": "en"
+  },
+  {
+   "id": "pg-3330",
+   "title": "The Analects",
+   "author": "Confucius",
+   "authorBirth": -552,
+   "authorDeath": -480,
+   "translator": "James Legge",
+   "year": -400,
+   "subject": "wisdom",
+   "topics": [
+    "Confucianism",
+    "Leadership"
+   ],
+   "summary": "Conversations between Confucius and his students about character, learning, family and good government.",
+   "why": "He cares about small conduct: how you greet, listen, apologise and lead. It rewards slow reading.",
+   "gutenberg": 3330,
+   "standardEbooks": "confucius/analects/james-legge",
+   "language": "en"
+  },
+  {
+   "id": "pg-769",
+   "title": "The Book of Tea",
+   "author": "Okakura Kakuzō",
+   "authorBirth": 1862,
+   "authorDeath": 1913,
+   "year": 1906,
+   "subject": "wisdom",
+   "topics": [
+    "Taoism",
+    "Buddhism"
+   ],
+   "summary": "An essay that uses the tea ceremony to explain Japanese ideas of beauty, simplicity and imperfection.",
+   "why": "It takes one quiet hour, and it changes how you see an ordinary room.",
+   "gutenberg": 769,
+   "standardEbooks": "okakura-kakuzo/the-book-of-tea",
+   "language": "en"
+  },
+  {
+   "id": "pg-58585",
+   "title": "The Prophet",
+   "author": "Kahlil Gibran",
+   "authorBirth": 1883,
+   "authorDeath": 1931,
+   "year": 1923,
+   "subject": "wisdom",
+   "topics": [
+    "Relationships",
+    "Emotion"
+   ],
+   "summary": "A prophet about to sail home answers questions about love, work, children, pain and death.",
+   "why": "People read these pages at weddings and funerals for a reason. The chapter on children is the one parents remember.",
+   "gutenberg": 58585,
+   "standardEbooks": "kahlil-gibran/the-prophet",
+   "language": "en"
+  },
+  {
+   "id": "pg-2500",
+   "title": "Siddhartha",
+   "author": "Hermann Hesse",
+   "authorBirth": 1877,
+   "authorDeath": 1962,
+   "year": 1922,
+   "subject": "wisdom",
+   "topics": [
+    "Buddhism",
+    "Human nature"
+   ],
+   "summary": "A young man in ancient India leaves home, teachers, wealth and love in search of a wisdom no one can hand him.",
+   "why": "It is a novel for anyone who suspects that some things can only be learned by living them.",
+   "gutenberg": 2500,
+   "standardEbooks": "hermann-hesse/siddhartha/various-translators",
+   "language": "en"
+  },
+  {
+   "id": "pg-1228",
+   "title": "On the Origin of Species",
+   "author": "Charles Darwin",
+   "authorBirth": 1809,
+   "authorDeath": 1882,
+   "year": 1859,
+   "subject": "science",
+   "topics": [
+    "Evolution",
+    "Scientific thinking"
+   ],
+   "summary": "Darwin’s argument for evolution by natural selection, laid out as one long and careful case.",
+   "why": "Watch how he raises every objection against himself before anyone else can. It is a master class in arguing honestly.",
+   "gutenberg": 1228,
+   "language": "en"
+  },
+  {
+   "id": "pg-5001",
+   "title": "Relativity: The Special and General Theory",
+   "author": "Albert Einstein",
+   "authorBirth": 1879,
+   "authorDeath": 1955,
+   "translator": "Robert W. Lawson",
+   "year": 1916,
+   "subject": "science",
+   "topics": [
+    "Scientific thinking",
+    "First principles"
+   ],
+   "summary": "Einstein explains his own theory to the general reader, with trains, clocks and very little mathematics.",
+   "why": "You will not follow all of it the first time. The pleasure is in seeing a mind question something as ordinary as at the same moment.",
+   "gutenberg": 5001,
+   "language": "en"
+  },
+  {
+   "id": "pg-14474",
+   "title": "The Chemical History of a Candle",
+   "author": "Michael Faraday",
+   "authorBirth": 1791,
+   "authorDeath": 1867,
+   "year": 1861,
+   "subject": "science",
+   "topics": [
+    "Scientific thinking"
+   ],
+   "summary": "Six Christmas lectures for young people that find most of chemistry and physics inside a single flame.",
+   "why": "This is how to look at a thing properly. It may be the best popular science ever given.",
+   "gutenberg": 14474,
+   "language": "en"
+  },
+  {
+   "id": "pg-37157",
+   "title": "Science and Hypothesis",
+   "author": "Henri Poincaré",
+   "authorBirth": 1854,
+   "authorDeath": 1912,
+   "year": 1902,
+   "subject": "science",
+   "topics": [
+    "Scientific thinking",
+    "Mathematics"
+   ],
+   "summary": "A great mathematician considers what in science is fact, what is convention and what is a useful guess.",
+   "why": "It cures two mistakes at once: that science proves everything, and that it is therefore only opinion.",
+   "gutenberg": 37157,
+   "language": "en"
+  },
+  {
+   "id": "pg-33283",
+   "title": "Calculus Made Easy",
+   "author": "Silvanus P. Thompson",
+   "authorBirth": 1851,
+   "authorDeath": 1916,
+   "year": 1910,
+   "subject": "science",
+   "topics": [
+    "Mathematics"
+   ],
+   "summary": "The kindest mathematics textbook ever written, which begins by deliberately deflating the terror of the symbols.",
+   "why": "What one fool can do, another can, as its epigraph says. It has rescued students for more than a century.",
+   "gutenberg": 33283,
+   "language": "en"
+  },
+  {
+   "id": "pg-41568",
+   "title": "An Introduction to Mathematics",
+   "author": "Alfred North Whitehead",
+   "authorBirth": 1861,
+   "authorDeath": 1947,
+   "year": 1911,
+   "subject": "science",
+   "topics": [
+    "Mathematics",
+    "First principles"
+   ],
+   "summary": "Whitehead explains what mathematics is about, as opposed to how to do the sums.",
+   "why": "Good for anyone who passed the examinations but never saw the point.",
+   "gutenberg": 41568,
+   "language": "en"
+  },
+  {
+   "id": "pg-97",
+   "title": "Flatland",
+   "author": "Edwin A. Abbott",
+   "authorBirth": 1838,
+   "authorDeath": 1926,
+   "year": 1884,
+   "subject": "science",
+   "topics": [
+    "Mathematics",
+    "Critical thinking"
+   ],
+   "summary": "A square who lives in two dimensions is visited by a sphere, and nobody at home believes him.",
+   "why": "Part geometry lesson, part satire on class and certainty. You will finish it wondering what you cannot see.",
+   "gutenberg": 97,
+   "standardEbooks": "edwin-a-abbott/flatland",
+   "language": "en"
+  },
+  {
+   "id": "pg-15114",
+   "title": "The Laws of Thought",
+   "author": "George Boole",
+   "authorBirth": 1815,
+   "authorDeath": 1864,
+   "year": 1854,
+   "subject": "science",
+   "topics": [
+    "Computing",
+    "Logic",
+    "Mathematics"
+   ],
+   "summary": "Boole turns reasoning into algebra. Every computer now runs on the result.",
+   "why": "It is demanding, but the first few chapters are readable and show a new science being thought up from nothing.",
+   "gutenberg": 15114,
+   "language": "en"
+  },
+  {
+   "id": "pg-57532",
+   "title": "Passages from the Life of a Philosopher",
+   "author": "Charles Babbage",
+   "authorBirth": 1791,
+   "authorDeath": 1871,
+   "year": 1864,
+   "subject": "science",
+   "topics": [
+    "Computing",
+    "Inventors"
+   ],
+   "summary": "The irritable, brilliant designer of the first programmable computer remembers his machines, his enemies and the street musicians outside his window.",
+   "why": "The nearest thing computing has to a first memoir, written eighty years before a machine like his was finished.",
+   "gutenberg": 57532,
+   "language": "en"
+  },
+  {
+   "id": "pg-59112",
+   "title": "R.U.R. (Rossum’s Universal Robots)",
+   "author": "Karel Čapek",
+   "authorBirth": 1890,
+   "authorDeath": 1938,
+   "translator": "Paul Selver and Nigel Playfair",
+   "year": 1920,
+   "subject": "science",
+   "topics": [
+    "Computing",
+    "Morality"
+   ],
+   "summary": "The play that gave the world the word robot. A factory makes artificial workers, and then they stop obeying.",
+   "why": "It set out the questions about work, rights and purpose that we are only now obliged to answer.",
+   "gutenberg": 59112,
+   "standardEbooks": "karel-capek/r-u-r/paul-selver_nigel-playfair",
+   "language": "en"
+  },
+  {
+   "id": "pg-46036",
+   "title": "The Sidereal Messenger",
+   "author": "Galileo Galilei",
+   "authorBirth": 1564,
+   "authorDeath": 1642,
+   "translator": "Edward Stafford Carlos",
+   "year": 1610,
+   "subject": "science",
+   "topics": [
+    "Astronomy",
+    "Scientific thinking"
+   ],
+   "summary": "Galileo’s first report of what he saw through a telescope: mountains on the Moon, and four small stars circling Jupiter.",
+   "why": "You can follow the discovery of Jupiter’s moons night by night in his own sketches.",
+   "gutenberg": 46036,
+   "language": "en"
+  },
+  {
+   "id": "pg-4341",
+   "title": "Mutual Aid",
+   "author": "Peter Kropotkin",
+   "authorBirth": 1842,
+   "authorDeath": 1921,
+   "year": 1902,
+   "subject": "science",
+   "topics": [
+    "Evolution",
+    "Human nature"
+   ],
+   "summary": "A naturalist and revolutionary gathers evidence that co-operation, as well as competition, helps species survive.",
+   "why": "Read it after Darwin. Biologists now take the question seriously, though not always his answers.",
+   "gutenberg": 4341,
+   "standardEbooks": "peter-kropotkin/mutual-aid",
+   "language": "en"
+  },
+  {
+   "id": "pg-35461",
+   "title": "A Short History of the World",
+   "author": "H. G. Wells",
+   "authorBirth": 1866,
+   "authorDeath": 1946,
+   "year": 1922,
+   "subject": "history",
+   "topics": [
+    "World history"
+   ],
+   "summary": "From the formation of the Earth to the aftermath of the First World War in sixty-seven short chapters.",
+   "why": "It is dated in places and coloured by its time, but few books give you the whole shape of the story so quickly.",
+   "gutenberg": 35461,
+   "language": "en"
+  },
+  {
+   "id": "pg-754",
+   "title": "The Story of Mankind",
+   "author": "Hendrik Willem van Loon",
+   "authorBirth": 1882,
+   "authorDeath": 1944,
+   "year": 1921,
+   "subject": "history",
+   "topics": [
+    "World history"
+   ],
+   "summary": "A warm, illustrated history written for his grandchildren, and winner of the first Newbery Medal.",
+   "why": "Do not be put off by the intended age. He explains causes better than most histories for adults.",
+   "gutenberg": 754,
+   "language": "en"
+  },
+  {
+   "id": "pg-2707",
+   "title": "The Histories, Volume 1",
+   "author": "Herodotus",
+   "authorBirth": -481,
+   "authorDeath": -421,
+   "translator": "G. C. Macaulay",
+   "year": -430,
+   "subject": "history",
+   "topics": [
+    "Ancient world"
+   ],
+   "summary": "The first work of history: Persians, Egyptians, Greeks and an endless supply of excellent stories.",
+   "why": "Herodotus travels, asks, and reports what he was told even when he does not believe it. It is curiosity turned into a method.",
+   "gutenberg": 2707,
+   "language": "en"
+  },
+  {
+   "id": "pg-7142",
+   "title": "The History of the Peloponnesian War",
+   "author": "Thucydides",
+   "authorBirth": -456,
+   "authorDeath": -396,
+   "translator": "Richard Crawley",
+   "year": -400,
+   "subject": "history",
+   "topics": [
+    "Ancient world",
+    "Power",
+    "War"
+   ],
+   "summary": "An Athenian general’s cool account of how two alliances slid into a ruinous war.",
+   "why": "The speeches, the plague and the Melian dialogue are still set for students of politics. He wrote it, he says, to last for ever.",
+   "gutenberg": 7142,
+   "standardEbooks": "thucydides/history-of-the-peloponnesian-war/richard-crawley",
+   "language": "en"
+  },
+  {
+   "id": "pg-674",
+   "title": "Lives of the Noble Grecians and Romans",
+   "author": "Plutarch",
+   "authorBirth": 46,
+   "authorDeath": 120,
+   "translator": "John Dryden and others, revised by Arthur Hugh Clough",
+   "year": 100,
+   "subject": "history",
+   "topics": [
+    "Ancient world",
+    "Leaders"
+   ],
+   "summary": "Paired biographies of Greek and Roman leaders, chosen to show character in action.",
+   "why": "Shakespeare took his Romans from it. Pick one pair, such as Alexander and Caesar, rather than trying to read straight through.",
+   "gutenberg": 674,
+   "language": "en"
+  },
+  {
+   "id": "pg-731",
+   "title": "The Decline and Fall of the Roman Empire, Volume 1",
+   "author": "Edward Gibbon",
+   "authorBirth": 1737,
+   "authorDeath": 1794,
+   "year": 1776,
+   "subject": "history",
+   "topics": [
+    "Ancient world",
+    "Statecraft"
+   ],
+   "summary": "The opening volume of the grandest history in English, from the age of the Antonines to Constantine.",
+   "why": "Come for the empire and stay for the footnotes. No one has ever been so elegantly sarcastic for so long.",
+   "gutenberg": 731,
+   "language": "en"
+  },
+  {
+   "id": "pg-20203",
+   "title": "The Autobiography of Benjamin Franklin",
+   "author": "Benjamin Franklin",
+   "authorBirth": 1706,
+   "authorDeath": 1790,
+   "year": 1791,
+   "subject": "biography",
+   "topics": [
+    "Founders",
+    "Inventors",
+    "Habit"
+   ],
+   "summary": "A runaway apprentice becomes printer, scientist and statesman, and tells his son how he did it.",
+   "why": "The little chart on which he marked his daily failings is the ancestor of every habit tracker. He admits that he never got order right.",
+   "gutenberg": 20203,
+   "standardEbooks": "benjamin-franklin/the-autobiography-of-benjamin-franklin",
+   "language": "en"
+  },
+  {
+   "id": "pg-23",
+   "title": "Narrative of the Life of Frederick Douglass",
+   "author": "Frederick Douglass",
+   "authorBirth": 1818,
+   "authorDeath": 1895,
+   "year": 1845,
+   "subject": "biography",
+   "topics": [
+    "Leaders",
+    "Resilience"
+   ],
+   "summary": "Douglass tells how he was born into slavery, taught himself to read and escaped.",
+   "why": "Nothing else shows so clearly what reading is for. It is brief, exact and unforgettable, and it includes scenes of cruelty.",
+   "gutenberg": 23,
+   "standardEbooks": "frederick-douglass/narrative-of-the-life-of-frederick-douglass",
+   "language": "en"
+  },
+  {
+   "id": "pg-2376",
+   "title": "Up from Slavery",
+   "author": "Booker T. Washington",
+   "authorBirth": 1856,
+   "authorDeath": 1915,
+   "year": 1901,
+   "subject": "biography",
+   "topics": [
+    "Leaders",
+    "Resilience"
+   ],
+   "summary": "From slavery to the founding of the Tuskegee Institute, whose students made their own bricks.",
+   "why": "A practical account of building an institution from nothing. His politics were contested then and now, so it reads well beside Douglass.",
+   "gutenberg": 2376,
+   "standardEbooks": "booker-t-washington/up-from-slavery",
+   "language": "en"
+  },
+  {
+   "id": "pg-2397",
+   "title": "The Story of My Life",
+   "author": "Helen Keller",
+   "authorBirth": 1880,
+   "authorDeath": 1968,
+   "year": 1903,
+   "subject": "biography",
+   "topics": [
+    "Resilience",
+    "Thinkers"
+   ],
+   "summary": "Written at twenty-two by a woman who had been deaf and blind since infancy, with letters by her and her teacher.",
+   "why": "The moment at the water pump, when a word first means something, belongs to everyone who has ever learned anything.",
+   "gutenberg": 2397,
+   "standardEbooks": "helen-keller/the-story-of-my-life",
+   "language": "en"
+  },
+  {
+   "id": "pg-17976",
+   "title": "The Autobiography of Andrew Carnegie",
+   "author": "Andrew Carnegie",
+   "authorBirth": 1835,
+   "authorDeath": 1919,
+   "year": 1920,
+   "subject": "biography",
+   "topics": [
+    "Founders",
+    "Entrepreneurship"
+   ],
+   "summary": "A Scottish weaver’s son becomes the richest man in the world and then sets about giving it away.",
+   "why": "The early chapters, on telegraph offices and borrowed books, are the best. Notice what he passes over quickly, the Homestead strike above all.",
+   "gutenberg": 17976,
+   "language": "en"
+  },
+  {
+   "id": "pg-820",
+   "title": "Edison: His Life and Inventions",
+   "author": "Frank Lewis Dyer and Thomas Commerford Martin",
+   "authorBirth": 1870,
+   "authorDeath": 1941,
+   "year": 1910,
+   "subject": "biography",
+   "topics": [
+    "Inventors",
+    "Entrepreneurship"
+   ],
+   "summary": "A detailed life of Edison by two men who worked with him.",
+   "why": "It is admiring, but rich in particulars about how the laboratory actually ran. It is really a book about trying things.",
+   "gutenberg": 820,
+   "language": "en"
+  },
+  {
+   "id": "pg-69617",
+   "title": "Pierre Curie",
+   "author": "Marie Curie",
+   "authorBirth": 1867,
+   "authorDeath": 1934,
+   "year": 1923,
+   "subject": "biography",
+   "topics": [
+    "Scientists"
+   ],
+   "summary": "Marie Curie’s memoir of her husband and their work, followed by a rare short account of her own life.",
+   "why": "She describes years of labour in a leaking shed as the best and happiest of their lives.",
+   "gutenberg": 69617,
+   "language": "en"
+  },
+  {
+   "id": "pg-2010",
+   "title": "The Autobiography of Charles Darwin",
+   "author": "Charles Darwin",
+   "authorBirth": 1809,
+   "authorDeath": 1882,
+   "year": 1887,
+   "subject": "biography",
+   "topics": [
+    "Scientists"
+   ],
+   "summary": "A modest sketch written for his family, about beetles, the Beagle and how he worked.",
+   "why": "He describes his habit of writing down at once any fact that went against his theory, because those were the ones he forgot.",
+   "gutenberg": 2010,
+   "language": "en"
+  },
+  {
+   "id": "pg-10378",
+   "title": "Autobiography",
+   "author": "John Stuart Mill",
+   "authorBirth": 1806,
+   "authorDeath": 1873,
+   "year": 1873,
+   "subject": "biography",
+   "topics": [
+    "Thinkers"
+   ],
+   "summary": "Mill was taught Greek at three and suffered a breakdown at twenty. He explains both with great candour.",
+   "why": "The chapter on his mental crisis, and on how poetry helped him out of it, is one of the wisest things ever written about ambition.",
+   "gutenberg": 10378,
+   "standardEbooks": "john-stuart-mill/the-autobiography-of-john-stuart-mill",
+   "language": "en"
+  },
+  {
+   "id": "pg-4367",
+   "title": "Personal Memoirs of U. S. Grant",
+   "author": "Ulysses S. Grant",
+   "authorBirth": 1822,
+   "authorDeath": 1885,
+   "year": 1885,
+   "subject": "biography",
+   "topics": [
+    "Leaders",
+    "War"
+   ],
+   "summary": "Grant finished these memoirs days before he died, to rescue his family from debt.",
+   "why": "It is the plainest and best writing by any American president, and a study in deciding calmly without enough information.",
+   "gutenberg": 4367,
+   "standardEbooks": "ulysses-s-grant/personal-memoirs-of-ulysses-s-grant",
+   "language": "en"
+  },
+  {
+   "id": "pg-3335",
+   "title": "Theodore Roosevelt: An Autobiography",
+   "author": "Theodore Roosevelt",
+   "authorBirth": 1858,
+   "authorDeath": 1919,
+   "year": 1913,
+   "subject": "biography",
+   "topics": [
+    "Leaders",
+    "Confidence"
+   ],
+   "summary": "A sickly, timid boy remakes himself into a rancher, a reformer and a president.",
+   "why": "He explains how he learned courage by acting as though he were not afraid. The energy is contagious even when you disagree with him.",
+   "gutenberg": 3335,
+   "standardEbooks": "theodore-roosevelt/an-autobiography",
+   "language": "en"
+  },
+  {
+   "id": "pg-5000",
+   "title": "The Notebooks of Leonardo da Vinci",
+   "author": "Leonardo da Vinci",
+   "authorBirth": 1452,
+   "authorDeath": 1519,
+   "translator": "Jean Paul Richter",
+   "year": 1510,
+   "subject": "biography",
+   "topics": [
+    "Inventors",
+    "Scientists"
+   ],
+   "summary": "Notes on painting, water, flight, anatomy and jokes, gathered from thousands of scattered pages.",
+   "why": "Leonardo looks harder than anyone. Browse, do not march. Then buy a notebook.",
+   "gutenberg": 5000,
+   "language": "en"
+  },
+  {
+   "id": "pg-40461",
+   "title": "Indian Home Rule (Hind Swaraj)",
+   "author": "M. K. Gandhi",
+   "authorBirth": 1869,
+   "authorDeath": 1948,
+   "year": 1909,
+   "subject": "biography",
+   "topics": [
+    "Leaders",
+    "Thinkers"
+   ],
+   "summary": "Written on a ship in ten days as a conversation between a reader and an editor, this is Gandhi’s argument for self-rule.",
+   "why": "Self-rule here begins with ruling yourself. His hostility to machines and doctors will provoke you, as he meant it to.",
+   "gutenberg": 40461,
+   "language": "en"
+  },
+  {
+   "id": "pg-132",
+   "title": "The Art of War",
+   "author": "Sun Tzu",
+   "translator": "Lionel Giles",
+   "year": -500,
+   "subject": "strategy",
+   "topics": [
+    "War",
+    "Power"
+   ],
+   "summary": "Thirteen terse chapters on preparation, deception, terrain and winning without fighting.",
+   "why": "It is quoted more than it is read. The real theme is knowing yourself and your situation before you move.",
+   "gutenberg": 132,
+   "standardEbooks": "sun-tzu/the-art-of-war/lionel-giles",
+   "language": "en"
+  },
+  {
+   "id": "pg-1232",
+   "title": "The Prince",
+   "author": "Niccolò Machiavelli",
+   "authorBirth": 1469,
+   "authorDeath": 1527,
+   "translator": "W. K. Marriott",
+   "year": 1532,
+   "subject": "strategy",
+   "topics": [
+    "Power",
+    "Statecraft"
+   ],
+   "summary": "Advice to a new ruler on how to win a state and keep it, by a diplomat who had lost his post.",
+   "why": "He describes what people in power do rather than what they say. You can disapprove and still learn to recognise it.",
+   "gutenberg": 1232,
+   "standardEbooks": "niccolo-machiavelli/the-prince/w-k-marriott",
+   "language": "en"
+  },
+  {
+   "id": "pg-10827",
+   "title": "Discourses on Livy",
+   "author": "Niccolò Machiavelli",
+   "authorBirth": 1469,
+   "authorDeath": 1527,
+   "translator": "Ninian Hill Thomson",
+   "year": 1531,
+   "subject": "strategy",
+   "topics": [
+    "Statecraft",
+    "Power"
+   ],
+   "summary": "Machiavelli’s longer and more hopeful book, about how free republics rise, endure and decay.",
+   "why": "Read it after The Prince. You will find that its author preferred citizens to princes.",
+   "gutenberg": 10827,
+   "standardEbooks": "niccolo-machiavelli/discourses-on-livy/ninian-hill-thomson",
+   "language": "en"
+  },
+  {
+   "id": "pg-1946",
+   "title": "On War",
+   "author": "Carl von Clausewitz",
+   "authorBirth": 1780,
+   "authorDeath": 1831,
+   "translator": "J. J. Graham",
+   "year": 1832,
+   "subject": "strategy",
+   "topics": [
+    "War",
+    "Decision-making"
+   ],
+   "summary": "A Prussian officer’s unfinished theory of war: friction, uncertainty, and force as an instrument of politics.",
+   "why": "Anyone who makes plans should know what he says about friction, the reason simple things turn out to be difficult.",
+   "gutenberg": 1946,
+   "language": "en"
+  },
+  {
+   "id": "pg-3207",
+   "title": "Leviathan",
+   "author": "Thomas Hobbes",
+   "authorBirth": 1588,
+   "authorDeath": 1679,
+   "year": 1651,
+   "subject": "strategy",
+   "topics": [
+    "Statecraft",
+    "Human nature"
+   ],
+   "summary": "Writing after a civil war, Hobbes imagines life without government and reasons his way to an almighty state.",
+   "why": "Chapter thirteen contains the most famous description of human nature in English. Decide whether you agree with it.",
+   "gutenberg": 3207,
+   "standardEbooks": "thomas-hobbes/leviathan",
+   "language": "en"
+  },
+  {
+   "id": "pg-6762",
+   "title": "Politics",
+   "author": "Aristotle",
+   "authorBirth": -385,
+   "authorDeath": -323,
+   "translator": "William Ellis",
+   "year": -335,
+   "subject": "strategy",
+   "topics": [
+    "Statecraft",
+    "Ethics"
+   ],
+   "summary": "Aristotle compares constitutions and asks what a community is for.",
+   "why": "His thoughts on the middle class, on revolutions and on why states fail are still fresh. His defence of slavery is a warning about clever people and convenient conclusions.",
+   "gutenberg": 6762,
+   "language": "en"
+  },
+  {
+   "id": "pg-12096",
+   "title": "Bushido, the Soul of Japan",
+   "author": "Inazō Nitobe",
+   "authorBirth": 1862,
+   "authorDeath": 1933,
+   "year": 1900,
+   "subject": "strategy",
+   "topics": [
+    "War",
+    "Leadership"
+   ],
+   "summary": "An account of the samurai code for Western readers: courage, courtesy, honesty, loyalty and self-control.",
+   "why": "It is more a modern interpretation than a record, but it is a thoughtful one, written to be understood across cultures.",
+   "gutenberg": 12096,
+   "language": "en"
+  },
+  {
+   "id": "pg-68987",
+   "title": "On the Manner of Negotiating with Princes",
+   "author": "François de Callières",
+   "authorBirth": 1645,
+   "authorDeath": 1717,
+   "translator": "Alexander Frederick Whyte",
+   "year": 1716,
+   "subject": "strategy",
+   "topics": [
+    "Negotiation",
+    "Statecraft"
+   ],
+   "summary": "A French diplomat explains how to choose, brief and be a good negotiator.",
+   "why": "He prized patience, honesty and careful listening over cunning, because a reputation for trickery ruins the next negotiation.",
+   "gutenberg": 68987,
+   "language": "en"
+  },
+  {
+   "id": "pg-2554",
+   "title": "Crime and Punishment",
+   "author": "Fyodor Dostoevsky",
+   "authorBirth": 1821,
+   "authorDeath": 1881,
+   "translator": "Constance Garnett",
+   "year": 1866,
+   "subject": "literature",
+   "topics": [
+    "Morality",
+    "Human nature"
+   ],
+   "summary": "A poor student persuades himself that he has the right to kill, and then has to live inside that idea.",
+   "why": "No textbook shows rationalisation at work so closely. It is also a very good thriller.",
+   "gutenberg": 2554,
+   "standardEbooks": "fyodor-dostoevsky/crime-and-punishment/constance-garnett",
+   "language": "en"
+  },
+  {
+   "id": "pg-28054",
+   "title": "The Brothers Karamazov",
+   "author": "Fyodor Dostoevsky",
+   "authorBirth": 1821,
+   "authorDeath": 1881,
+   "translator": "Constance Garnett",
+   "year": 1880,
+   "subject": "literature",
+   "topics": [
+    "Morality",
+    "Human nature"
+   ],
+   "summary": "Three brothers, a dreadful father and a murder, with every large question about faith and freedom thrown in.",
+   "why": "Save it for a season when you have time. The Grand Inquisitor chapter alone has kept philosophers busy ever since.",
+   "gutenberg": 28054,
+   "standardEbooks": "fyodor-dostoevsky/the-brothers-karamazov/constance-garnett",
+   "language": "en"
+  },
+  {
+   "id": "pg-145",
+   "title": "Middlemarch",
+   "author": "George Eliot",
+   "authorBirth": 1819,
+   "authorDeath": 1880,
+   "year": 1871,
+   "subject": "literature",
+   "topics": [
+    "Relationships",
+    "Morality"
+   ],
+   "summary": "Two marriages, several ambitions and one provincial town, watched by the wisest narrator in English fiction.",
+   "why": "Eliot understands every character, including the ones you dislike. It is the best training in fairness that fiction offers.",
+   "gutenberg": 145,
+   "standardEbooks": "george-eliot/middlemarch",
+   "language": "en"
+  },
+  {
+   "id": "pg-1342",
+   "title": "Pride and Prejudice",
+   "author": "Jane Austen",
+   "authorBirth": 1775,
+   "authorDeath": 1817,
+   "year": 1813,
+   "subject": "literature",
+   "topics": [
+    "Relationships",
+    "Cognitive bias"
+   ],
+   "summary": "Two clever people form a wrong first impression and defend it for far too long.",
+   "why": "It is a comedy about how confident judgement goes astray, and about the painful pleasure of admitting it.",
+   "gutenberg": 1342,
+   "standardEbooks": "jane-austen/pride-and-prejudice",
+   "language": "en"
+  },
+  {
+   "id": "pg-1399",
+   "title": "Anna Karenina",
+   "author": "Leo Tolstoy",
+   "authorBirth": 1828,
+   "authorDeath": 1910,
+   "translator": "Constance Garnett",
+   "year": 1878,
+   "subject": "literature",
+   "topics": [
+    "Relationships",
+    "Morality"
+   ],
+   "summary": "One marriage breaks and another slowly forms, in a novel that seems to know what everyone is thinking.",
+   "why": "Tolstoy notices what people do with their hands when they are lying. Read it for the attention.",
+   "gutenberg": 1399,
+   "standardEbooks": "leo-tolstoy/anna-karenina/constance-garnett",
+   "language": "en"
+  },
+  {
+   "id": "pg-2600",
+   "title": "War and Peace",
+   "author": "Leo Tolstoy",
+   "authorBirth": 1828,
+   "authorDeath": 1910,
+   "translator": "Louise and Aylmer Maude",
+   "year": 1869,
+   "subject": "literature",
+   "topics": [
+    "Human nature",
+    "Relationships"
+   ],
+   "summary": "Several families grow up, blunder, love and suffer while Napoleon marches into Russia.",
+   "why": "Its length is a gift, because you live there for a while. Pierre’s long search for a useful life is the heart of it.",
+   "gutenberg": 2600,
+   "standardEbooks": "leo-tolstoy/war-and-peace/louise-maude_aylmer-maude",
+   "language": "en"
+  },
+  {
+   "id": "pg-1524",
+   "title": "Hamlet",
+   "author": "William Shakespeare",
+   "authorBirth": 1564,
+   "authorDeath": 1616,
+   "year": 1603,
+   "subject": "literature",
+   "topics": [
+    "Human nature",
+    "Morality"
+   ],
+   "summary": "A prince with a duty to act cannot stop thinking about it.",
+   "why": "Half the phrases will be familiar. It is still the fullest portrait of a mind arguing with itself.",
+   "gutenberg": 1524,
+   "standardEbooks": "william-shakespeare/hamlet",
+   "language": "en"
+  },
+  {
+   "id": "pg-84",
+   "title": "Frankenstein",
+   "author": "Mary Shelley",
+   "authorBirth": 1797,
+   "authorDeath": 1851,
+   "year": 1818,
+   "subject": "literature",
+   "topics": [
+    "Morality",
+    "Human nature"
+   ],
+   "summary": "A young scientist makes a living being, is horrified and runs away from it. The being does not forget.",
+   "why": "The question is not whether he should have made it, but what he owed it afterwards. Shelley began it at eighteen.",
+   "gutenberg": 84,
+   "standardEbooks": "mary-shelley/frankenstein",
+   "language": "en"
+  },
+  {
+   "id": "pg-2542",
+   "title": "A Doll’s House",
+   "author": "Henrik Ibsen",
+   "authorBirth": 1828,
+   "authorDeath": 1906,
+   "translator": "R. Farquharson Sharp",
+   "year": 1879,
+   "subject": "literature",
+   "topics": [
+    "Relationships",
+    "Morality"
+   ],
+   "summary": "A happy marriage is examined over three days at Christmas and turns out to be something else.",
+   "why": "You can read it in an evening. Its closing sound effect was heard across Europe.",
+   "gutenberg": 2542,
+   "standardEbooks": "henrik-ibsen/a-dolls-house/r-farquharson-sharp",
+   "language": "en"
+  },
+  {
+   "id": "pg-64317",
+   "title": "The Great Gatsby",
+   "author": "F. Scott Fitzgerald",
+   "authorBirth": 1896,
+   "authorDeath": 1940,
+   "year": 1925,
+   "subject": "literature",
+   "topics": [
+    "Human nature",
+    "Relationships"
+   ],
+   "summary": "A mysterious millionaire gives extravagant parties for the sake of one guest.",
+   "why": "It is a short, beautiful book about wanting the wrong thing with your whole heart.",
+   "gutenberg": 64317,
+   "standardEbooks": "f-scott-fitzgerald/the-great-gatsby",
+   "language": "en"
+  }
+ ],
+ "paths": [
+  {
+   "id": "foundation",
+   "title": "Build your foundation",
+   "subtitle": "Seven short books to start with",
+   "intent": "You want to read more and are not sure where to begin. These are brief, clear and useful on their own, and each makes the next easier.",
+   "subject": "growth",
+   "steps": [
+    {
+     "bookID": "pg-2274",
+     "note": "Find the time first. This takes one evening."
+    },
+    {
+     "bookID": "pg-45109",
+     "note": "One idea to stand on: know what is yours to control."
+    },
+    {
+     "bookID": "pg-4507",
+     "note": "A small book about where attention goes."
+    },
+    {
+     "bookID": "pg-20203",
+     "note": "See someone put a plan for himself into practice, and fall short, cheerfully."
+    },
+    {
+     "bookID": "pg-43855",
+     "note": "Ten minutes on money and work, from the same man."
+    },
+    {
+     "bookID": "pg-14474",
+     "note": "Learn to look closely at one ordinary thing."
+    },
+    {
+     "bookID": "pg-5827",
+     "note": "Finish by asking what you really know."
+    }
+   ]
+  },
+  {
+   "id": "mind",
+   "title": "Master your mind",
+   "subtitle": "Attention, habit and calm",
+   "intent": "For when your thoughts run you rather than the other way about. It moves from daily practice to the reasons behind it.",
+   "subject": "philosophy",
+   "steps": [
+    {
+     "bookID": "pg-12811",
+     "note": "Begin with good humour: your brain is a machine, and you can learn to drive it."
+    },
+    {
+     "bookID": "pg-45109",
+     "note": "The Stoic rules in their shortest form."
+    },
+    {
+     "bookID": "pg-15877",
+     "note": "The same rules, used under pressure by someone with every excuse not to bother."
+    },
+    {
+     "bookID": "pg-56075",
+     "note": "Seneca on anger. Read those chapters twice."
+    },
+    {
+     "bookID": "pg-16287",
+     "note": "A psychologist explains why habits hold, and how to set them."
+    },
+    {
+     "bookID": "pg-2017",
+     "note": "Another tradition reaches the same mountain from the far side."
+    },
+    {
+     "bookID": "pg-57628",
+     "note": "The chapters on habit, attention and will are worth the climb."
+    }
+   ]
+  },
+  {
+   "id": "communicator",
+   "title": "Become a better communicator",
+   "subtitle": "Listen, write, then speak",
+   "intent": "Most advice starts with the stage. This path starts with attention, then the sentence, and only then the audience.",
+   "subject": "communication",
+   "steps": [
+    {
+     "bookID": "pg-27830",
+     "note": "Good talk is mostly listening."
+    },
+    {
+     "bookID": "pg-17476",
+     "note": "Recognise your own bad habits of speech."
+    },
+    {
+     "bookID": "pg-37134",
+     "note": "Cut what the sentence does not need."
+    },
+    {
+     "bookID": "pg-17470",
+     "note": "Learn to hear jargon, especially your own."
+    },
+    {
+     "bookID": "pg-16317",
+     "note": "Now stand up. Do the exercises aloud."
+    },
+    {
+     "bookID": "pg-10731",
+     "note": "Know the tricks, so that you need not use them."
+    },
+    {
+     "bookID": "pg-23",
+     "note": "End with someone for whom words were freedom."
+    }
+   ]
+  },
+  {
+   "id": "money",
+   "title": "Understand money",
+   "subtitle": "From your own pocket to the whole economy",
+   "intent": "It starts with saving and ends with systems. None of it is advice about particular investments.",
+   "subject": "finance",
+   "steps": [
+    {
+     "bookID": "pg-43855",
+     "note": "Spend less than you earn. Franklin says it best."
+    },
+    {
+     "bookID": "pg-8581",
+     "note": "The same lesson from a showman who had gone broke."
+    },
+    {
+     "bookID": "pg-833",
+     "note": "Why we spend to be seen."
+    },
+    {
+     "bookID": "pg-24518",
+     "note": "What happens when everyone wants the same thing at once. Read the first three chapters."
+    },
+    {
+     "bookID": "pg-60979",
+     "note": "The view from inside the market, by someone it ruined more than once."
+    },
+    {
+     "bookID": "pg-4359",
+     "note": "How banks work, and why they stop."
+    },
+    {
+     "bookID": "pg-3300",
+     "note": "The founding text. Begin with Book One."
+    },
+    {
+     "bookID": "pg-15776",
+     "note": "What happens when leaders ignore all of it."
+    }
+   ]
+  },
+  {
+   "id": "entrepreneur",
+   "title": "Think like an entrepreneur",
+   "subtitle": "Seeing, building, selling, lasting",
+   "intent": "Founders in their own words, with the people who studied them. Read critically: these are winners telling their own stories.",
+   "subject": "business",
+   "steps": [
+    {
+     "bookID": "pg-368",
+     "note": "Look at what is already in front of you."
+    },
+    {
+     "bookID": "pg-17976",
+     "note": "How a poor boy learned to spot what was coming."
+    },
+    {
+     "bookID": "pg-7213",
+     "note": "Design the price first, then the product."
+    },
+    {
+     "bookID": "pg-820",
+     "note": "Invention as steady, organised trial."
+    },
+    {
+     "bookID": "pg-21959",
+     "note": "On people: hiring, selling and staying liked."
+    },
+    {
+     "bookID": "pg-6435",
+     "note": "Measure the work, and notice what measuring misses."
+    },
+    {
+     "bookID": "pg-61364",
+     "note": "How attention is won, and how it is manufactured."
+    },
+    {
+     "bookID": "pg-17090",
+     "note": "Partnership, credit and the long view."
+    }
+   ]
+  },
+  {
+   "id": "discipline",
+   "title": "Develop intellectual discipline",
+   "subtitle": "How to think without fooling yourself",
+   "intent": "Method before opinions. By the end you should be slower to conclude and better at changing your mind.",
+   "subject": "science",
+   "steps": [
+    {
+     "bookID": "pg-37423",
+     "note": "What thinking is, step by step."
+    },
+    {
+     "bookID": "pg-59",
+     "note": "Doubt on purpose, and in order."
+    },
+    {
+     "bookID": "pg-575",
+     "note": "Read Of Studies first, then whatever draws you."
+    },
+    {
+     "bookID": "pg-9662",
+     "note": "Fit your belief to the evidence."
+    },
+    {
+     "bookID": "pg-34901",
+     "note": "Know the other side’s case. The second chapter is the centre."
+    },
+    {
+     "bookID": "pg-37157",
+     "note": "What science can promise and what it cannot."
+    },
+    {
+     "bookID": "pg-1228",
+     "note": "One of the greatest arguments ever made, with its author arguing against himself."
+    }
+   ]
+  },
+  {
+   "id": "human-nature",
+   "title": "Understand human nature",
+   "subtitle": "Alone, together, and in a crowd",
+   "intent": "Science, philosophy and fiction taking turns, because none of them manages it alone.",
+   "subject": "psychology",
+   "steps": [
+    {
+     "bookID": "pg-67363",
+     "note": "How we feel for one another, and watch ourselves being watched."
+    },
+    {
+     "bookID": "pg-1227",
+     "note": "What faces give away."
+    },
+    {
+     "bookID": "pg-445",
+     "note": "What becomes of judgement in a group. Read it with care."
+    },
+    {
+     "bookID": "pg-6456",
+     "note": "Why we act on a picture rather than the world."
+    },
+    {
+     "bookID": "pg-1342",
+     "note": "Two intelligent people being wrong."
+    },
+    {
+     "bookID": "pg-2554",
+     "note": "A clever person’s excuses, from the inside."
+    },
+    {
+     "bookID": "pg-145",
+     "note": "Everyone, seen fairly."
+    }
+   ]
+  },
+  {
+   "id": "power",
+   "title": "Read power clearly",
+   "subtitle": "Strategy, states and those who run them",
+   "intent": "Not a manual for getting power. It is a way of recognising it, in history and at work.",
+   "subject": "strategy",
+   "steps": [
+    {
+     "bookID": "pg-132",
+     "note": "Win by preparing."
+    },
+    {
+     "bookID": "pg-1232",
+     "note": "What rulers do, whatever they say."
+    },
+    {
+     "bookID": "pg-10827",
+     "note": "The same author on why free states last longer."
+    },
+    {
+     "bookID": "pg-7142",
+     "note": "Watch it all go wrong between two great powers."
+    },
+    {
+     "bookID": "pg-1946",
+     "note": "Read Book One: why plans fail."
+    },
+    {
+     "bookID": "pg-68987",
+     "note": "The alternative to war: how to talk."
+    },
+    {
+     "bookID": "pg-4367",
+     "note": "A commander who disliked war, on deciding calmly."
+    },
+    {
+     "bookID": "pg-40461",
+     "note": "A different idea of strength altogether."
+    }
+   ]
+  },
+  {
+   "id": "east",
+   "title": "The wisdom of Asia",
+   "subtitle": "Five traditions, gently introduced",
+   "intent": "Short texts for slow reading. A page a day is a good pace.",
+   "subject": "wisdom",
+   "steps": [
+    {
+     "bookID": "pg-769",
+     "note": "Begin over a cup of tea."
+    },
+    {
+     "bookID": "pg-216",
+     "note": "One chapter each morning."
+    },
+    {
+     "bookID": "pg-59709",
+     "note": "The same way, with jokes."
+    },
+    {
+     "bookID": "pg-3330",
+     "note": "How to behave, starting with small things."
+    },
+    {
+     "bookID": "pg-2017",
+     "note": "On the mind and its habits."
+    },
+    {
+     "bookID": "pg-2388",
+     "note": "Do the work and let go of the reward."
+    },
+    {
+     "bookID": "pg-3283",
+     "note": "Begin with the Katha."
+    },
+    {
+     "bookID": "pg-2500",
+     "note": "End with a novel about someone who had to find out for himself."
+    }
+   ]
+  }
+ ],
+ "features": [
+  {
+   "id": "one-evening",
+   "title": "Finished in an evening",
+   "subtitle": "Small books with long afterlives",
+   "subject": "growth",
+   "bookIDs": [
+    "pg-45109",
+    "pg-2274",
+    "pg-4507",
+    "pg-43855",
+    "pg-368",
+    "pg-8581",
+    "pg-37134",
+    "pg-769",
+    "pg-2542",
+    "pg-97"
+   ]
+  },
+  {
+   "id": "own-words",
+   "title": "In their own words",
+   "subtitle": "Lives told by the people who lived them",
+   "subject": "biography",
+   "bookIDs": [
+    "pg-23",
+    "pg-20203",
+    "pg-2397",
+    "pg-2010",
+    "pg-2376",
+    "pg-10378",
+    "pg-4367",
+    "pg-17976",
+    "pg-69617",
+    "pg-3335"
+   ]
+  },
+  {
+   "id": "thinking-machines",
+   "title": "Before the computer",
+   "subtitle": "Where the ideas behind thinking machines began",
+   "subject": "science",
+   "bookIDs": [
+    "pg-15114",
+    "pg-57532",
+    "pg-59112",
+    "pg-84",
+    "pg-41568",
+    "pg-33283"
+   ]
+  },
+  {
+   "id": "novels",
+   "title": "Novels that explain people",
+   "subtitle": "Better than most textbooks at it",
+   "subject": "literature",
+   "bookIDs": [
+    "pg-1342",
+    "pg-145",
+    "pg-1399",
+    "pg-2554",
+    "pg-28054",
+    "pg-2600",
+    "pg-64317",
+    "pg-84"
+   ]
+  },
+  {
+   "id": "hard-times",
+   "title": "For difficult times",
+   "subtitle": "Written by people who were having one",
+   "subject": "philosophy",
+   "bookIDs": [
+    "pg-14328",
+    "pg-15877",
+    "pg-45109",
+    "pg-23",
+    "pg-10715",
+    "pg-58585",
+    "pg-10378"
+   ]
+  },
+  {
+   "id": "argue",
+   "title": "Books that argue with each other",
+   "subtitle": "Read any two, then decide",
+   "subject": "strategy",
+   "bookIDs": [
+    "pg-1232",
+    "pg-10827",
+    "pg-3207",
+    "pg-34901",
+    "pg-1228",
+    "pg-4341",
+    "pg-3300",
+    "pg-55308"
+   ]
+  }
+ ],
+ "insights": [
+  {
+   "id": "15877-0",
+   "text": "Such as are thy habitual thoughts, such also will be the character of thy mind; for the soul is dyed by the thoughts.",
+   "bookID": "pg-15877",
+   "source": "Book V"
+  },
+  {
+   "id": "15877-1",
+   "text": "The best way of avenging thyself is not to become like the wrong-doer.",
+   "bookID": "pg-15877",
+   "source": "Book VI"
+  },
+  {
+   "id": "15877-2",
+   "text": "In the morning when thou risest unwillingly, let this thought be present,—I am rising to the work of a human being.",
+   "bookID": "pg-15877",
+   "source": "Book V"
+  },
+  {
+   "id": "45109-3",
+   "text": "Men are disturbed not by things, but by the views which they take of things.",
+   "bookID": "pg-45109",
+   "source": "V"
+  },
+  {
+   "id": "45109-4",
+   "text": "There are things which are within our power, and there are things which are beyond our power.",
+   "bookID": "pg-45109",
+   "source": "I"
+  },
+  {
+   "id": "34901-5",
+   "text": "He who knows only his own side of the case, knows little of that.",
+   "bookID": "pg-34901",
+   "source": "Chapter II"
+  },
+  {
+   "id": "205-6",
+   "text": "The cost of a thing is the amount of what I will call life which is required to be exchanged for it, immediately or in the long run.",
+   "bookID": "pg-205",
+   "source": "Economy"
+  },
+  {
+   "id": "205-7",
+   "text": "It is never too late to give up our prejudices.",
+   "bookID": "pg-205",
+   "source": "Economy"
+  },
+  {
+   "id": "2944-8",
+   "text": "A foolish consistency is the hobgoblin of little minds, adored by little statesmen and philosophers and divines.",
+   "bookID": "pg-2944",
+   "source": "Self-Reliance"
+  },
+  {
+   "id": "2944-9",
+   "text": "Trust thyself: every heart vibrates to that iron string.",
+   "bookID": "pg-2944",
+   "source": "Self-Reliance"
+  },
+  {
+   "id": "6456-10",
+   "text": "For the most part we do not first see, and then define, we define first and then see.",
+   "bookID": "pg-6456",
+   "source": "Chapter VI"
+  },
+  {
+   "id": "2274-11",
+   "text": "The supply of time is truly a daily miracle, an affair genuinely astonishing when one examines it.",
+   "bookID": "pg-2274",
+   "source": "The Daily Miracle"
+  },
+  {
+   "id": "4507-12",
+   "text": "A man is literally what he thinks, his character being the complete sum of all his thoughts.",
+   "bookID": "pg-4507",
+   "source": "Thought and Character"
+  },
+  {
+   "id": "575-13",
+   "text": "Read not to contradict and confute; nor to believe and take for granted; nor to find talk and discourse; but to weigh and consider.",
+   "bookID": "pg-575",
+   "source": "Of Studies"
+  },
+  {
+   "id": "575-14",
+   "text": "Reading maketh a full man; conference a ready man; and writing an exact man.",
+   "bookID": "pg-575",
+   "source": "Of Studies"
+  },
+  {
+   "id": "575-15",
+   "text": "Some books are to be tasted, others to be swallowed, and some few to be chewed and digested.",
+   "bookID": "pg-575",
+   "source": "Of Studies"
+  },
+  {
+   "id": "43855-16",
+   "text": "A small leak will sink a great ship.",
+   "bookID": "pg-43855",
+   "source": "The Way to Wealth"
+  },
+  {
+   "id": "37134-17",
+   "text": "Vigorous writing is concise. A sentence should contain no unnecessary words, a paragraph no unnecessary sentences, for the same reason that a drawing should have no unnecessary lines and a machine no unnecessary parts.",
+   "bookID": "pg-37134",
+   "source": "Omit needless words"
+  },
+  {
+   "id": "216-18",
+   "text": "The journey of a thousand li commenced with a single step.",
+   "bookID": "pg-216",
+   "source": "Chapter 64"
+  },
+  {
+   "id": "216-19",
+   "text": "He who knows other men is discerning; he who knows himself is intelligent.",
+   "bookID": "pg-216",
+   "source": "Chapter 33"
+  },
+  {
+   "id": "2017-20",
+   "text": "All that we are is the result of what we have thought: it is founded on our thoughts, it is made up of our thoughts.",
+   "bookID": "pg-2017",
+   "source": "The Twin-Verses"
+  },
+  {
+   "id": "2017-21",
+   "text": "For hatred does not cease by hatred at any time: hatred ceases by love, this is an old rule.",
+   "bookID": "pg-2017",
+   "source": "The Twin-Verses"
+  },
+  {
+   "id": "3330-22",
+   "text": "Learning without thought is labour lost; thought without learning is perilous.",
+   "bookID": "pg-3330",
+   "source": "Book II"
+  },
+  {
+   "id": "3330-23",
+   "text": "When we see men of worth, we should think of equalling them; when we see men of a contrary character, we should turn inwards and examine ourselves.",
+   "bookID": "pg-3330",
+   "source": "Book IV"
+  },
+  {
+   "id": "20203-24",
+   "text": "On the whole, tho’ I never arrived at the perfection I had been so ambitious of obtaining, but fell far short of it, yet I was, by the endeavour, a better and a happier man than I otherwise should have been if I had not attempted it.",
+   "bookID": "pg-20203",
+   "source": "Chapter IX"
+  },
+  {
+   "id": "23-25",
+   "text": "From that moment, I understood the pathway from slavery to freedom.",
+   "bookID": "pg-23",
+   "source": "Chapter VI"
+  },
+  {
+   "id": "10378-26",
+   "text": "Ask yourself whether you are happy, and you cease to be so.",
+   "bookID": "pg-10378",
+   "source": "Chapter V"
+  },
+  {
+   "id": "132-27",
+   "text": "Supreme excellence consists in breaking the enemy’s resistance without fighting.",
+   "bookID": "pg-132",
+   "source": "Attack by Stratagem"
+  },
+  {
+   "id": "132-28",
+   "text": "If you know the enemy and know yourself, you need not fear the result of a hundred battles.",
+   "bookID": "pg-132",
+   "source": "Attack by Stratagem"
+  },
+  {
+   "id": "1946-29",
+   "text": "Everything is very simple in War, but the simplest thing is difficult.",
+   "bookID": "pg-1946",
+   "source": "Book I, Chapter VII"
+  },
+  {
+   "id": "145-30",
+   "text": "The growing good of the world is partly dependent on unhistoric acts.",
+   "bookID": "pg-145",
+   "source": "Finale"
+  },
+  {
+   "id": "145-31",
+   "text": "If we had a keen vision and feeling of all ordinary human life, it would be like hearing the grass grow and the squirrel’s heart beat, and we should die of that roar which lies on the other side of silence.",
+   "bookID": "pg-145",
+   "source": "Chapter XX"
+  },
+  {
+   "id": "1342-32",
+   "text": "Till this moment, I never knew myself.",
+   "bookID": "pg-1342",
+   "source": "Chapter XXXVI"
+  },
+  {
+   "id": "1342-33",
+   "text": "Think only of the past as its remembrance gives you pleasure.",
+   "bookID": "pg-1342",
+   "source": "Chapter LVIII"
+  },
+  {
+   "id": "9662-34",
+   "text": "A wise man, therefore, proportions his belief to the evidence.",
+   "bookID": "pg-9662",
+   "source": "Section X"
+  },
+  {
+   "id": "59-35",
+   "text": "The first was never to accept anything for true which I did not clearly know to be such.",
+   "bookID": "pg-59",
+   "source": "Part II"
+  },
+  {
+   "id": "24518-36",
+   "text": "Men, it has been well said, think in herds; it will be seen that they go mad in herds, while they only recover their senses slowly, and one by one.",
+   "bookID": "pg-24518",
+   "source": "Preface"
+  },
+  {
+   "id": "14328-37",
+   "text": "Nothing is wretched, but thinking makes it so.",
+   "bookID": "pg-14328",
+   "source": "Book II"
+  },
+  {
+   "id": "2010-38",
+   "text": "I had, also, during many years followed a golden rule, namely, that whenever a published fact, a new observation or thought came across me, which was opposed to my general results, to make a memorandum of it without fail and at once.",
+   "bookID": "pg-2010",
+   "source": "Autobiography"
+  },
+  {
+   "id": "2397-39",
+   "text": "That living word awakened my soul, gave it light, hope, joy, set it free!",
+   "bookID": "pg-2397",
+   "source": "Chapter IV"
+  },
+  {
+   "id": "2376-40",
+   "text": "Success is to be measured not so much by the position that one has reached in life as by the obstacles which he has overcome while trying to succeed.",
+   "bookID": "pg-2376",
+   "source": "Chapter II"
+  },
+  {
+   "id": "5827-41",
+   "text": "Philosophy is to be studied, not for the sake of any definite answers to its questions",
+   "bookID": "pg-5827",
+   "source": "The Value of Philosophy"
+  },
+  {
+   "id": "16287-42",
+   "text": "Keep the faculty of effort alive in you by a little gratuitous exercise every day.",
+   "bookID": "pg-16287",
+   "source": "The Laws of Habit"
+  },
+  {
+   "id": "17470-43",
+   "text": "Whenever you feel an impulse to perpetrate a piece of exceptionally fine writing, obey it—whole-heartedly—and delete it before sending your manuscript to press.",
+   "bookID": "pg-17470",
+   "source": "On Style"
+  },
+  {
+   "id": "8581-44",
+   "text": "Money is in some respects like fire; it is a very excellent servant but a terrible master.",
+   "bookID": "pg-8581",
+   "source": "Avoid debt"
+  },
+  {
+   "id": "769-45",
+   "text": "Those who cannot feel the littleness of great things in themselves are apt to overlook the greatness of little things in others.",
+   "bookID": "pg-769",
+   "source": "The Cup of Humanity"
+  }
+ ]
+}
