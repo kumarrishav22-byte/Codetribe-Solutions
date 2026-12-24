@@ -1,0 +1,13 @@
+name: iOS
+on:
+  push:
+    paths-ignore: ["docs/**", "**.md"]
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sw_vers; ls /Applications | grep -i xcode; xcodebuild -version
+          xcrun simctl list devices available | tail -40
