@@ -45,7 +45,7 @@ enum EPUBInspector {
     static func words(in publication: Publication) async -> [String: Int] {
         var counts: [String: Int] = [:]
         for link in publication.readingOrder {
-            guard let resource = publication.get(link), case let .success(html) = await resource.readAsString() else { continue }
+            guard let resource = publication.get(link), case let .success(html) = await resource.read().asString() else { continue }
             counts[link.url().string] = await Task.detached(priority: .utility) { WordCounter.count(html: html) }.value
         }
         return counts
@@ -176,19 +176,19 @@ final class EPUBEngine: ReadingEngine {
 
     override func go(toLocator json: String) {
         guard let locator = try? Locator(jsonString: json) else { return }
-        jump { await $0.go(to: locator, options: .none) }
+        jump { _ = await $0.go(to: locator, options: .none) }
     }
 
     override func go(to item: OutlineItem) {
         guard links.indices.contains(item.id) else { return }
         let link = links[item.id]
-        jump { await $0.go(to: link, options: .none) }
+        jump { _ = await $0.go(to: link, options: .none) }
     }
 
     override func go(toProgress progress: Double) {
         jump { [publication] navigator in
             guard let locator = await publication?.locate(progression: min(max(progress, 0), 1)) else { return }
-            await navigator.go(to: locator, options: .none)
+            _ = await navigator.go(to: locator, options: .none)
         }
     }
 
@@ -215,7 +215,6 @@ final class EPUBEngine: ReadingEngine {
 
     override func search(_ query: String, found: @escaping ([SearchHit]) -> Void) async {
         guard let publication, case let .success(results) = await publication.search(query: query) else { return }
-        defer { results.close() }
         var count = 0
         while !Task.isCancelled, count < 500, case let .success(page?) = await results.next() {
             let hits = page.locators.compactMap { locator -> SearchHit? in
