@@ -4,7 +4,7 @@ import UIKit
 
 /// Draws a page, then tints it. The file itself is never altered.
 private final class ThemedPage: PDFPage {
-    static nonisolated(unsafe) var theme = ReadingTheme.paper
+    nonisolated(unsafe) static var theme = ReadingTheme.paper
 
     override func draw(with box: PDFDisplayBox, to context: CGContext) {
         super.draw(with: box, to: context)
@@ -103,7 +103,8 @@ final class PDFEngine: ReadingEngine {
         view.onAction = { [weak self] in self?.select($0) }
         view.document = document
         configure()
-        let tap = UITapGestureRecognizer(target: self, action: #selector(tapped))
+        tapDelegate.onTap = { [weak self] in self?.tapped($0) }
+        let tap = UITapGestureRecognizer(target: tapDelegate, action: #selector(TapDelegate.fire))
         tap.delegate = tapDelegate
         view.addGestureRecognizer(tap)
         loadOutline(document)
@@ -132,11 +133,13 @@ final class PDFEngine: ReadingEngine {
     }
 
     private final class TapDelegate: NSObject, UIGestureRecognizerDelegate {
+        var onTap: ((UITapGestureRecognizer) -> Void)?
+        @objc func fire(_ gesture: UITapGestureRecognizer) { onTap?(gesture) }
         func gestureRecognizer(_: UIGestureRecognizer, shouldRecognizeSimultaneouslyWith _: UIGestureRecognizer) -> Bool { true }
     }
     private let tapDelegate = TapDelegate()
 
-    @objc private func tapped(_ gesture: UITapGestureRecognizer) {
+    private func tapped(_ gesture: UITapGestureRecognizer) {
         if view.currentSelection != nil { view.clearSelection(); return }
         let point = gesture.location(in: view)
         if let page = view.page(for: point, nearest: false), let hit = page.annotation(at: view.convert(point, to: page)) {
