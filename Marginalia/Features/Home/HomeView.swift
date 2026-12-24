@@ -187,7 +187,7 @@ private struct StartCard: View {
                 Text("Open your first book").font(.literary(.title2, .semibold))
                 Text(handbook == nil ? "Choose something from Discover and it will wait for you here." : "The Reader’s Handbook is already on your shelf: a short guide to reading well.").font(.subheadline).foregroundStyle(Palette.inkSoft)
                 if let handbook {
-                    Button("Start reading") { router.read(handbook, from: origin) }.buttonStyle(FilledButtonStyle()).accessibilityIdentifier("start-handbook")
+                    Button("Start reading") { router.read(handbook, from: origin) }.buttonStyle(FilledButtonStyle()).padding(.top, Space.xs).accessibilityIdentifier("start-handbook")
                 } else {
                     Button("Find a book") { router.tab = .discover }.buttonStyle(FilledButtonStyle())
                 }
@@ -281,7 +281,7 @@ struct GoalSheet: View {
 /// Shared by onboarding, Home and Settings.
 struct GoalControls: View {
     @Environment(Preferences.self) private var preferences
-    private let choices = [5, 10, 15, 20, 30, 45, 60]
+    private let choices = [5, 10, 15, 20, 30, 60]
 
     var body: some View {
         @Bindable var preferences = preferences
@@ -314,21 +314,27 @@ private struct InsightCard: View {
                 Text(insight.text).font(.literary(.title2)).lineSpacing(6).textSelection(.enabled)
                 HStack(spacing: Space.xs) {
                     if let item = catalog.book(insight.bookID) {
-                        NavigationLink(value: Route.catalog(item)) { Text(insight.source).font(.subheadline.weight(.medium)).multilineTextAlignment(.leading).foregroundStyle(Palette.accent).frame(minHeight: 44) }
+                        NavigationLink(value: Route.catalog(item)) { Text(attribution(insight)).font(.subheadline.weight(.medium)).multilineTextAlignment(.leading).foregroundStyle(Palette.accent).frame(minHeight: 44) }
                     } else { Text(insight.source).font(.subheadline) }
                     Spacer()
                     Button(keptID == insight.id ? "Kept" : "Keep in notebook", systemImage: keptID == insight.id ? "checkmark" : "quote.opening") {
-                        library.annotate(.quote, text: insight.text, in: nil, attribution: insight.source)
+                        library.annotate(.quote, text: insight.text, in: nil, attribution: attribution(insight))
                         withAnimation(Motion.quick) { keptID = insight.id }
                         Haptics.success()
                     }
                     .labelStyle(.iconOnly).frame(width: 44, height: 44).disabled(keptID == insight.id)
-                    ShareLink(item: "“\(insight.text)”\n\(insight.source)").labelStyle(.iconOnly).frame(width: 44, height: 44)
+                    ShareLink(item: "“\(insight.text)”\n\(attribution(insight))").labelStyle(.iconOnly).frame(width: 44, height: 44)
                 }
             }
             .marginRule(width: 3)
             .padding(.horizontal, Space.margin)
         }
+    }
+
+    /// Author, book, and the chapter it comes from.
+    private func attribution(_ insight: DailyInsight) -> String {
+        guard let item = catalog.book(insight.bookID) else { return insight.source }
+        return ([item.author, item.title] + (insight.source == item.title ? [] : [insight.source])).joined(separator: ", ")
     }
 }
 

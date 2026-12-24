@@ -42,7 +42,7 @@ struct DiscoverView: View {
                 ForEach(catalog.index.features) { feature in
                     NavigationLink(value: Route.feature(feature.id)) { FeatureCard(feature: feature) }
                         .buttonStyle(PressableStyle())
-                        .containerRelativeFrame(.horizontal) { width, _ in min(width - Space.margin * 2, 420) }
+                        .containerRelativeFrame(.horizontal) { width, _ in min(width - 28, 420) } // The margins are already taken off; this leaves the next card in view.
                 }
             }
             .scrollTargetLayout()
@@ -106,26 +106,29 @@ private struct FeatureCard: View {
 
     var body: some View {
         let items = feature.bookIDs.compactMap { catalog.book($0) }
-        ZStack(alignment: .bottomLeading) {
-            feature.subject.cloth
-            HStack(spacing: -22) {
-                ForEach(Array(items.prefix(5).enumerated()), id: \.element.id) { offset, item in
-                    CoverView(info: item.cover, width: 92).rotationEffect(.degrees(Double(offset) * 3 - 6)).zIndex(Double(5 - offset))
+        // The covers are an overlay so that a wide fan can never stretch the card.
+        feature.subject.cloth
+            .overlay(alignment: .top) {
+                HStack(spacing: -22) {
+                    ForEach(Array(items.prefix(5).enumerated()), id: \.element.id) { offset, item in
+                        CoverView(info: item.cover, width: 84).rotationEffect(.degrees(Double(offset) * 3 - 6)).zIndex(Double(offset))
+                    }
                 }
+                .fixedSize()
+                .padding(.top, 34)
+                .scrollTransition(.interactive, axis: .horizontal) { view, phase in view.offset(x: phase.value * -70) }
+                .accessibilityHidden(true)
             }
-            .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
-            .padding(.top, 34)
-            .scrollTransition(.interactive, axis: .horizontal) { view, phase in view.offset(x: phase.value * -70) }
-            .accessibilityHidden(true)
-            LinearGradient(colors: [.clear, .black.opacity(0.72)], startPoint: .center, endPoint: .bottom)
-            VStack(alignment: .leading, spacing: 4) {
-                Text(feature.title).font(.literary(.title2, .semibold))
-                Text(feature.subtitle).font(.subheadline).opacity(0.9).lineLimit(2)
+            .overlay { LinearGradient(colors: [.clear, .black.opacity(0.72)], startPoint: .center, endPoint: .bottom) }
+            .overlay(alignment: .bottomLeading) {
+                VStack(alignment: .leading, spacing: 4) {
+                    Text(feature.title).font(.literary(.title2, .semibold))
+                    Text(feature.subtitle).font(.subheadline).opacity(0.9).lineLimit(2)
+                }
+                .foregroundStyle(.white)
+                .multilineTextAlignment(.leading)
+                .padding(Space.l)
             }
-            .foregroundStyle(.white)
-            .multilineTextAlignment(.leading)
-            .padding(Space.l)
-        }
         .frame(height: 290)
         .clipShape(.rect(cornerRadius: 18, style: .continuous))
         .accessibilityElement(children: .combine)

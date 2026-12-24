@@ -163,8 +163,8 @@ struct StampedFigure {
             }
         case .growth: // Ridges
             for i in 0 ..< 7 {
-                let base = h * (0.66 + 0.045 * CGFloat(i))
-                let peak = w * (0.35 + 0.4 * vary(UInt64(i) + 2)), rise = h * (0.17 - 0.02 * CGFloat(i)) * (0.7 + 0.5 * vary(UInt64(i) + 20))
+                let base = h * (0.75 + 0.033 * CGFloat(i)) // Low enough to clear the lettering.
+                let peak = w * (0.35 + 0.4 * vary(UInt64(i) + 2)), rise = h * (0.15 - 0.016 * CGFloat(i)) * (0.7 + 0.5 * vary(UInt64(i) + 20))
                 var p = Path()
                 p.move(to: CGPoint(x: w * 0.12, y: base + h * 0.04))
                 p.addLine(to: CGPoint(x: peak, y: base - rise))

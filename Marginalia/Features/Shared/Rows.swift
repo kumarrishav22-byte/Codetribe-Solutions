@@ -122,6 +122,7 @@ struct CatalogRow: View {
         }
         .buttonStyle(PressableStyle())
         .coverSource(item.id)
+        .accessibilityIdentifier("row-\(item.id)")
     }
 }
 

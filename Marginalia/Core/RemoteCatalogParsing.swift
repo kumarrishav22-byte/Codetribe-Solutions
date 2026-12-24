@@ -76,6 +76,9 @@ enum GutendexParser {
         guard parts.count > 1 else { return withoutNotes.trimmingCharacters(in: .whitespaces) }
         // A second part with a digit is a date, not a forename.
         if parts[1].contains(where: \.isNumber) { return parts[0] }
+        // "Thomas, à Kempis" and "Francis, of Assisi" already read forwards; "Emperor of Rome" is an office.
+        if parts[1].first?.isLowercase == true { return "\(parts[0]) \(parts[1])" }
+        if parts[1].contains(" of ") { return parts[0] }
         return "\(parts[1]) \(parts[0])"
     }
 

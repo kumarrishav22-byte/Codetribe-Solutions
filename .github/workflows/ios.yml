@@ -32,15 +32,22 @@ jobs:
         with:
           path: .packages
           key: packages-${{ hashFiles('Marginalia.xcodeproj/project.pbxproj') }}
-      - name: Choose the newest iPhone simulator
+      - name: Choose the newest Xcode and iPhone simulator
         run: |
+          # The newest Xcode that has a matching simulator on this machine.
+          for app in $(ls -d /Applications/Xcode_*.app | grep -vi beta | sort -Vr); do
+            sdk=$(DEVELOPER_DIR=$app xcrun --sdk iphonesimulator --show-sdk-version 2>/dev/null) || continue
+            if xcrun simctl list runtimes | grep -q "^iOS $sdk "; then
+              sudo xcode-select -s "$app"; break
+            fi
+          done
           xcodebuild -version
           id=$(xcrun simctl list devices available -j | python3 -c "
           import json, sys
-          phones = [(tuple(map(int, os.split('iOS-')[1].split('-'))), d['name'], d['udid'])
+          phones = [(tuple(map(int, os.split('iOS-')[1].split('-'))), d['name'] == 'iPhone 17', d['name'], d['udid'])
                     for os, ds in json.load(sys.stdin)['devices'].items() if 'iOS-' in os
                     for d in ds if d['name'].startswith('iPhone') and 'SE' not in d['name']]
-          print(max(phones)[2])")
+          print(max(phones)[3])")
           echo "DESTINATION=platform=iOS Simulator,id=$id" >> "$GITHUB_ENV"
       - name: Build
         run: |

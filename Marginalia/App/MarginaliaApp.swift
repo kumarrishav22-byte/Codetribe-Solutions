@@ -6,6 +6,13 @@ struct MarginaliaApp: App {
     @UIApplicationDelegateAdaptor(AppDelegate.self) private var delegate
     private let services = AppServices.shared
 
+    init() {
+        // Large titles in the same serif as every other heading.
+        let base = UIFontDescriptor.preferredFontDescriptor(withTextStyle: .largeTitle)
+        let bold = base.withDesign(.serif)?.withSymbolicTraits(.traitBold) ?? base
+        UINavigationBar.appearance().largeTitleTextAttributes = [.font: UIFont(descriptor: bold, size: 0)]
+    }
+
     var body: some Scene {
         WindowGroup {
             RootView()

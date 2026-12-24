@@ -14,7 +14,7 @@ final class JourneyTests: XCTestCase {
     }
 
     private func picture(_ name: String) {
-        let shot = XCTAttachment(screenshot: app.screenshot())
+        let shot = XCTAttachment(screenshot: XCUIScreen.main.screenshot())
         shot.name = name
         shot.lifetime = .keepAlways
         add(shot)
@@ -49,10 +49,12 @@ final class JourneyTests: XCTestCase {
         for _ in 0 ..< 4 where !start.isHittable { app.swipeUp() }
         find("start-handbook").tap()
         find("page", 30)
-        Thread.sleep(forTimeInterval: 3) // The page draws itself in a web view.
+        // The page draws itself in a web view, which is slow to start on a cold simulator.
+        XCTAssertTrue(app.webViews.staticTexts.firstMatch.waitForExistence(timeout: 60), "The page stayed blank")
+        Thread.sleep(forTimeInterval: 1)
         picture("04 Reader")
         app.swipeLeft(); app.swipeLeft()
-        Thread.sleep(forTimeInterval: 1)
+        Thread.sleep(forTimeInterval: 2)
         picture("05 Reader, a chapter")
         app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)).tap()
         let appearance = app.buttons["Page appearance"]
@@ -70,7 +72,7 @@ final class JourneyTests: XCTestCase {
         for _ in 0 ..< 6 where !(shelf.exists && shelf.isHittable) { app.swipeUp() }
         picture("07 Discover")
         shelf.tap()
-        let cover = app.descendants(matching: .any)["cover-pg-15877"].firstMatch
+        let cover = app.descendants(matching: .any)["row-pg-15877"].firstMatch
         for _ in 0 ..< 6 where !(cover.exists && cover.isHittable) { app.swipeUp() }
         cover.tap()
         find("download"); picture("08 Book")
@@ -105,8 +107,7 @@ final class JourneyTests: XCTestCase {
         XCTAssertTrue(field.waitForExistence(timeout: 10))
         field.tap()
         field.typeText("meditations")
-        XCTAssertTrue(app.staticTexts["In the collection"].waitForExistence(timeout: 10))
-        XCTAssertTrue(app.staticTexts["Meditations"].firstMatch.exists)
+        find("row-pg-15877")
         picture("12 Search")
     }
 

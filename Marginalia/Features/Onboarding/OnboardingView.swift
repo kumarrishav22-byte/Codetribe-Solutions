@@ -68,7 +68,7 @@ struct OnboardingView: View {
     private var welcome: some View {
         VStack(spacing: Space.l) {
             Spacer()
-            FannedBooks(items: Array(catalog.index.books.prefix(5)))
+            FannedBooks(items: Array(Subject.allCases.compactMap { catalog.index.books(in: $0).first }.prefix(5)))
             Spacer()
             Text("Marginalia").font(.system(size: 46, weight: .semibold, design: .serif)).minimumScaleFactor(0.6).accessibilityAddTraits(.isHeader)
             Text("A private library of the books that have shaped how people think, with room in the margins for you.").font(.literary(.title3)).foregroundStyle(Palette.inkSoft).multilineTextAlignment(.center).lineSpacing(4)

@@ -88,6 +88,10 @@ final class RemoteCatalogTests: XCTestCase {
     func testDisplayNames() {
         XCTAssertEqual(GutendexParser.displayName("Aurelius, Marcus, Emperor of Rome"), "Marcus Aurelius")
         XCTAssertEqual(GutendexParser.displayName("Wells, H. G. (Herbert George)"), "H. G. Wells")
+        XCTAssertEqual(GutendexParser.displayName("Marcus Aurelius, Emperor of Rome, 121-180"), "Marcus Aurelius")
+        XCTAssertEqual(GutendexParser.displayName("Thomas, à Kempis, 1380-1471"), "Thomas à Kempis")
+        XCTAssertEqual(GutendexParser.displayName("Francis, of Assisi, Saint"), "Francis of Assisi")
+        XCTAssertEqual(GutendexParser.displayName("Augustine, Saint, Bishop of Hippo"), "Saint Augustine")
         XCTAssertEqual(GutendexParser.displayName("Plato"), "Plato")
         XCTAssertEqual(GutendexParser.displayName("Laozi, 604 BC-"), "Laozi")
     }
