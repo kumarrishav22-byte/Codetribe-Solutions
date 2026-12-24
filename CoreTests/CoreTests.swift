@@ -20,7 +20,7 @@ private func book(_ id: String, _ subject: Subject, title: String = "T", author:
     CatalogBook(id: id, title: title, author: author, subject: subject, topics: [], summary: "", gutenberg: 1, language: "en")
 }
 
-private func index(_ books: [CatalogBook], paths: [ReadingPath] = []) -> CatalogIndex {
+private func catalogIndex(_ books: [CatalogBook], paths: [ReadingPath] = []) -> CatalogIndex {
     CatalogIndex(CatalogDocument(books: books, paths: paths, features: [], insights: []))
 }
 
@@ -37,7 +37,7 @@ final class CatalogIndexTests: XCTestCase {
 
     func testRecommendationsFavourInterestsButKeepVariety() {
         let books = (0 ..< 10).map { book("p\($0)", .psychology) } + (0 ..< 3).map { book("s\($0)", .science) }
-        let picks = index(books).recommendations(interests: [.psychology], readingHistory: [], excluding: ["p0"], limit: 6)
+        let picks = catalogIndex(books).recommendations(interests: [.psychology], readingHistory: [], excluding: ["p0"], limit: 6)
         XCTAssertEqual(picks.first?.subject, .psychology)
         XCTAssertTrue(picks.contains { $0.subject == .science })
         XCTAssertFalse(picks.contains { $0.id == "p0" })
@@ -45,7 +45,7 @@ final class CatalogIndexTests: XCTestCase {
     }
 
     func testSearchIgnoresCaseAccentsAndWordOrder() {
-        let i = index([
+        let i = catalogIndex([
             book("1", .philosophy, title: "Pensées", author: "Blaise Pascal"),
             book("2", .philosophy, title: "Meditations", author: "Marcus Aurelius"),
         ])
@@ -58,7 +58,7 @@ final class CatalogIndexTests: XCTestCase {
     func testTitleMatchesOutrankSummaryMatches() {
         var a = book("a", .growth, title: "Other"); a.summary = "about habit"
         let b = book("b", .growth, title: "Habit")
-        XCTAssertEqual(index([a, b]).search("habit").map(\.id), ["b", "a"])
+        XCTAssertEqual(catalogIndex([a, b]).search("habit").map(\.id), ["b", "a"])
     }
 
     func testEditionsPreferStandardEbooks() {
