@@ -173,8 +173,14 @@ final class JourneyTests: XCTestCase {
             XCTFail("The book did not arrive. The page says: \(app.staticTexts.allElementsBoundByIndex.map(\.label).joined(separator: " | "))")
         }
         read.tap()
-        waitForPage("A downloaded book")
+        // The first page of this edition is a picture of its cover.
+        XCTAssertTrue(app.webViews.images.firstMatch.waitForExistence(timeout: 60) || app.webViews.staticTexts.firstMatch.exists, "The page stayed blank")
+        Thread.sleep(forTimeInterval: 1)
         picture("18 A downloaded book")
+        app.swipeLeft()
+        app.swipeLeft()
+        waitForPage("A downloaded book, turning pages")
+        picture("19 A downloaded book, inside")
     }
 
     // MARK: Helpers

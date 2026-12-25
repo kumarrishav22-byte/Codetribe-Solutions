@@ -83,6 +83,9 @@ final class EPUBEngine: ReadingEngine {
                         EditingAction(title: "Save quote", action: #selector(EPUBHostController.quoteSelection)),
                         .copy, .lookup, .translate, .share,
                     ],
+                    // Each chapter held ready runs its own web process. Fewer of them lets the first page appear sooner.
+                    preloadPreviousPositionCount: 1,
+                    preloadNextPositionCount: 2,
                     decorationTemplates: HTMLDecorationTemplate.defaultTemplates(alpha: 0.34, experimentalPositioning: true)
                 )
             )

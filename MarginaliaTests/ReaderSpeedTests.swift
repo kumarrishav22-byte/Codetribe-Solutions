@@ -22,6 +22,11 @@ final class ReaderSpeedTests: XCTestCase {
         func webView(_: WKWebView, didFinish _: WKNavigation!) { done() }
     }
 
+    private final class Weak {
+        weak var value: EPUBEngine?
+        init(_ value: EPUBEngine?) { self.value = value }
+    }
+
     private func blankPage() async -> TimeInterval {
         let start = Date(), loaded = expectation(description: "A bare web page")
         let watcher = LoadWatcher { loaded.fulfill() }
@@ -43,7 +48,7 @@ final class ReaderSpeedTests: XCTestCase {
             shown.assertForOverFulfill = false
             let start = Date()
             var engine: EPUBEngine? = EPUBEngine(url: url)
-            weak var remaining = engine
+            let remaining = Weak(engine)
             engine?.onMove = { _, _, _ in shown.fulfill() }
             let opening = Task { [engine] in await engine?.open(at: nil, style: ReadingStyle()) }
             while engine?.phase == .loading { try await Task.sleep(for: .milliseconds(20)) }
@@ -58,8 +63,8 @@ final class ReaderSpeedTests: XCTestCase {
             window.rootViewController = UIViewController()
             engine?.close()
             engine = nil
-            for _ in 0 ..< 50 where remaining != nil { try await Task.sleep(for: .milliseconds(100)) }
-            XCTAssertNil(remaining, "A closed book stays in memory")
+            for _ in 0 ..< 50 where remaining.value != nil { try await Task.sleep(for: .milliseconds(100)) }
+            XCTAssertNil(remaining.value, "A closed book stays in memory")
         }
     }
 }

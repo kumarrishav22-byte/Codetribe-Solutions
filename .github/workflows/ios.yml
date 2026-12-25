@@ -72,11 +72,12 @@ jobs:
         env:
           TEST_RUNNER_PHONE_IS_DARK: "1"
         run: |
-          xcrun simctl ui "${DESTINATION##*id=}" appearance dark
+          phone="${DESTINATION##*id=}"
+          xcrun simctl bootstatus "$phone" -b # Starts it if the earlier tests shut it down.
+          xcrun simctl ui "$phone" appearance dark
           xcodebuild test-without-building -project Marginalia.xcodeproj -scheme Marginalia -destination "$DESTINATION" \
             -only-testing:MarginaliaUITests/JourneyTests/testDarkModeFollowsThePhone \
             -derivedDataPath build -resultBundlePath Dark.xcresult CODE_SIGN_IDENTITY=- > dark.log 2>&1 || true
-          xcrun simctl ui "${DESTINATION##*id=}" appearance light
           scripts/annotate.sh error "Dark mode failures" "error:|Fatal error|crashed" dark.log
           grep -q "TEST EXECUTE SUCCEEDED" dark.log
       - name: Collect screenshots
