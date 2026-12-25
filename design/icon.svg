@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- A passage bracketed in the margin, as a reader would mark it. -->
+  <rect id="ground" width="1024" height="1024" fill="#F6F1E6"/>
+  <g id="text" fill="none" stroke="#22242B" stroke-linecap="round" stroke-width="34">
+    <path d="M486 236H1100" opacity=".2"/>
+    <path d="M486 374H1100"/><path d="M486 512H1100"/><path d="M486 650H884"/>
+    <path d="M486 788H1100" opacity=".2"/>
+  </g>
+  <path id="brace" d="M368 300C296 304 288 352 294 412C300 468 288 502 206 512C288 522 300 556 294 612C288 672 296 720 368 724" fill="none" stroke="#1F6157" stroke-width="58" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,18 @@
+// The only file you need to edit to build Marginalia under your own Apple account.
+
+// Must be unique across the App Store. Change it to something of your own.
+APP_BUNDLE_ID = app.marginalia.reader
+
+// Your ten-character team ID. Leave it empty and choose a team in Xcode instead if you prefer.
+DEVELOPMENT_TEAM =
+
+MARKETING_VERSION = 1.0
+CURRENT_PROJECT_VERSION = 1
+
+// iCloud sync needs a paid Apple Developer account. To switch it on, uncomment both lines.
+// CLOUD_CONTAINER = iCloud.$(APP_BUNDLE_ID)
+// CODE_SIGN_ENTITLEMENTS = Config/Cloud.entitlements
+CLOUD_CONTAINER =
+
+// Optional personal overrides that git ignores.
+#include? "Local.xcconfig"
